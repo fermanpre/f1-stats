@@ -1021,6 +1021,10 @@
   <url><loc>https://fermanpre.github.io/f1-stats/2025/2025-united-states-grand-prix/laps.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2025/2025-united-states-grand-prix/laptimes.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2025/index.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-abu-dhabi-grand-prix/gapchart.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-abu-dhabi-grand-prix/index.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-abu-dhabi-grand-prix/laps.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-abu-dhabi-grand-prix/laptimes.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-australian-grand-prix/gapchart.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-australian-grand-prix/index.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-australian-grand-prix/laps.html</loc></url>
@@ -1077,6 +1081,10 @@
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-japanese-grand-prix/index.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-japanese-grand-prix/laps.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-japanese-grand-prix/laptimes.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-las-vegas-grand-prix/gapchart.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-las-vegas-grand-prix/index.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-las-vegas-grand-prix/laps.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-las-vegas-grand-prix/laptimes.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-mexican-grand-prix/gapchart.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-mexican-grand-prix/index.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-mexican-grand-prix/laps.html</loc></url>
@@ -1089,6 +1097,10 @@
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-monaco-grand-prix/index.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-monaco-grand-prix/laps.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-monaco-grand-prix/laptimes.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-qatar-grand-prix/gapchart.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-qatar-grand-prix/index.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-qatar-grand-prix/laps.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-qatar-grand-prix/laptimes.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-singapore-grand-prix/gapchart.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-singapore-grand-prix/index.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-singapore-grand-prix/laps.html</loc></url>
@@ -1102,12 +1114,34 @@
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-united-states-grand-prix/laps.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/2026-united-states-grand-prix/laptimes.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/2026/index.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/2027/index.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/about.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/author.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/beer.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/changelog.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/albert-park.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/algarve.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/autodromo-hermanos-rodriguez.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/bahrain.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/baku.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/cota.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/gilles-villeneuve.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/hungaroring.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/interlagos.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/istanbul-park.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/jeddah.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/circuitos/las-vegas-strip.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/circuitos/lusail.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/madring.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/marina-bay.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/miami.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/monaco.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/monza.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/red-bull-ring.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/shanghai.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/silverstone.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/spa-francorchamps.html</loc></url>
+  <url><loc>https://fermanpre.github.io/f1-stats/circuitos/suzuka.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/circuitos/yas-marina.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/how-to-read.html</loc></url>
   <url><loc>https://fermanpre.github.io/f1-stats/index.html</loc></url>
