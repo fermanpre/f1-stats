@@ -447,6 +447,432 @@ p.subtitulo.sugerencia { font-style: italic; margin-top: -8px; }
 .grafico-linea.eq-desconocido-b { stroke: var(--eq-desconocido-b); }
 .grafico-punto.eq-desconocido-b, .grafico-punto-recortado.eq-desconocido-b { fill: var(--eq-desconocido-b); }
 .chip-comparativa.eq-desconocido-b .chip-swatch { background: var(--eq-desconocido-b); }
+.grafico-linea.eq-williams-1994-a { stroke: var(--eq-williams-1994-a); }
+.grafico-punto.eq-williams-1994-a, .grafico-punto-recortado.eq-williams-1994-a { fill: var(--eq-williams-1994-a); }
+.chip-comparativa.eq-williams-1994-a .chip-swatch { background: var(--eq-williams-1994-a); }
+.grafico-linea.eq-williams-1994-b { stroke: var(--eq-williams-1994-b); }
+.grafico-punto.eq-williams-1994-b, .grafico-punto-recortado.eq-williams-1994-b { fill: var(--eq-williams-1994-b); }
+.chip-comparativa.eq-williams-1994-b .chip-swatch { background: var(--eq-williams-1994-b); }
+.grafico-linea.eq-mclaren-1994-a { stroke: var(--eq-mclaren-1994-a); }
+.grafico-punto.eq-mclaren-1994-a, .grafico-punto-recortado.eq-mclaren-1994-a { fill: var(--eq-mclaren-1994-a); }
+.chip-comparativa.eq-mclaren-1994-a .chip-swatch { background: var(--eq-mclaren-1994-a); }
+.grafico-linea.eq-mclaren-1994-b { stroke: var(--eq-mclaren-1994-b); }
+.grafico-punto.eq-mclaren-1994-b, .grafico-punto-recortado.eq-mclaren-1994-b { fill: var(--eq-mclaren-1994-b); }
+.chip-comparativa.eq-mclaren-1994-b .chip-swatch { background: var(--eq-mclaren-1994-b); }
+.grafico-linea.eq-benetton-1994-a { stroke: var(--eq-benetton-1994-a); }
+.grafico-punto.eq-benetton-1994-a, .grafico-punto-recortado.eq-benetton-1994-a { fill: var(--eq-benetton-1994-a); }
+.chip-comparativa.eq-benetton-1994-a .chip-swatch { background: var(--eq-benetton-1994-a); }
+.grafico-linea.eq-benetton-1994-b { stroke: var(--eq-benetton-1994-b); }
+.grafico-punto.eq-benetton-1994-b, .grafico-punto-recortado.eq-benetton-1994-b { fill: var(--eq-benetton-1994-b); }
+.chip-comparativa.eq-benetton-1994-b .chip-swatch { background: var(--eq-benetton-1994-b); }
+.grafico-linea.eq-tyrrell-1994-a { stroke: var(--eq-tyrrell-1994-a); }
+.grafico-punto.eq-tyrrell-1994-a, .grafico-punto-recortado.eq-tyrrell-1994-a { fill: var(--eq-tyrrell-1994-a); }
+.chip-comparativa.eq-tyrrell-1994-a .chip-swatch { background: var(--eq-tyrrell-1994-a); }
+.grafico-linea.eq-tyrrell-1994-b { stroke: var(--eq-tyrrell-1994-b); }
+.grafico-punto.eq-tyrrell-1994-b, .grafico-punto-recortado.eq-tyrrell-1994-b { fill: var(--eq-tyrrell-1994-b); }
+.chip-comparativa.eq-tyrrell-1994-b .chip-swatch { background: var(--eq-tyrrell-1994-b); }
+.grafico-linea.eq-footwork-1994-a { stroke: var(--eq-footwork-1994-a); }
+.grafico-punto.eq-footwork-1994-a, .grafico-punto-recortado.eq-footwork-1994-a { fill: var(--eq-footwork-1994-a); }
+.chip-comparativa.eq-footwork-1994-a .chip-swatch { background: var(--eq-footwork-1994-a); }
+.grafico-linea.eq-footwork-1994-b { stroke: var(--eq-footwork-1994-b); }
+.grafico-punto.eq-footwork-1994-b, .grafico-punto-recortado.eq-footwork-1994-b { fill: var(--eq-footwork-1994-b); }
+.chip-comparativa.eq-footwork-1994-b .chip-swatch { background: var(--eq-footwork-1994-b); }
+.grafico-linea.eq-lotus-1994-a { stroke: var(--eq-lotus-1994-a); }
+.grafico-punto.eq-lotus-1994-a, .grafico-punto-recortado.eq-lotus-1994-a { fill: var(--eq-lotus-1994-a); }
+.chip-comparativa.eq-lotus-1994-a .chip-swatch { background: var(--eq-lotus-1994-a); }
+.grafico-linea.eq-lotus-1994-b { stroke: var(--eq-lotus-1994-b); }
+.grafico-punto.eq-lotus-1994-b, .grafico-punto-recortado.eq-lotus-1994-b { fill: var(--eq-lotus-1994-b); }
+.chip-comparativa.eq-lotus-1994-b .chip-swatch { background: var(--eq-lotus-1994-b); }
+.grafico-linea.eq-larrousse-1994-a { stroke: var(--eq-larrousse-1994-a); }
+.grafico-punto.eq-larrousse-1994-a, .grafico-punto-recortado.eq-larrousse-1994-a { fill: var(--eq-larrousse-1994-a); }
+.chip-comparativa.eq-larrousse-1994-a .chip-swatch { background: var(--eq-larrousse-1994-a); }
+.grafico-linea.eq-larrousse-1994-b { stroke: var(--eq-larrousse-1994-b); }
+.grafico-punto.eq-larrousse-1994-b, .grafico-punto-recortado.eq-larrousse-1994-b { fill: var(--eq-larrousse-1994-b); }
+.chip-comparativa.eq-larrousse-1994-b .chip-swatch { background: var(--eq-larrousse-1994-b); }
+.grafico-linea.eq-simtek-1994-a { stroke: var(--eq-simtek-1994-a); }
+.grafico-punto.eq-simtek-1994-a, .grafico-punto-recortado.eq-simtek-1994-a { fill: var(--eq-simtek-1994-a); }
+.chip-comparativa.eq-simtek-1994-a .chip-swatch { background: var(--eq-simtek-1994-a); }
+.grafico-linea.eq-simtek-1994-b { stroke: var(--eq-simtek-1994-b); }
+.grafico-punto.eq-simtek-1994-b, .grafico-punto-recortado.eq-simtek-1994-b { fill: var(--eq-simtek-1994-b); }
+.chip-comparativa.eq-simtek-1994-b .chip-swatch { background: var(--eq-simtek-1994-b); }
+.grafico-linea.eq-jordan-1994-a { stroke: var(--eq-jordan-1994-a); }
+.grafico-punto.eq-jordan-1994-a, .grafico-punto-recortado.eq-jordan-1994-a { fill: var(--eq-jordan-1994-a); }
+.chip-comparativa.eq-jordan-1994-a .chip-swatch { background: var(--eq-jordan-1994-a); }
+.grafico-linea.eq-jordan-1994-b { stroke: var(--eq-jordan-1994-b); }
+.grafico-punto.eq-jordan-1994-b, .grafico-punto-recortado.eq-jordan-1994-b { fill: var(--eq-jordan-1994-b); }
+.chip-comparativa.eq-jordan-1994-b .chip-swatch { background: var(--eq-jordan-1994-b); }
+.grafico-linea.eq-jordan-1995-a { stroke: var(--eq-jordan-1995-a); }
+.grafico-punto.eq-jordan-1995-a, .grafico-punto-recortado.eq-jordan-1995-a { fill: var(--eq-jordan-1995-a); }
+.chip-comparativa.eq-jordan-1995-a .chip-swatch { background: var(--eq-jordan-1995-a); }
+.grafico-linea.eq-jordan-1995-b { stroke: var(--eq-jordan-1995-b); }
+.grafico-punto.eq-jordan-1995-b, .grafico-punto-recortado.eq-jordan-1995-b { fill: var(--eq-jordan-1995-b); }
+.chip-comparativa.eq-jordan-1995-b .chip-swatch { background: var(--eq-jordan-1995-b); }
+.grafico-linea.eq-ligier-1994-a { stroke: var(--eq-ligier-1994-a); }
+.grafico-punto.eq-ligier-1994-a, .grafico-punto-recortado.eq-ligier-1994-a { fill: var(--eq-ligier-1994-a); }
+.chip-comparativa.eq-ligier-1994-a .chip-swatch { background: var(--eq-ligier-1994-a); }
+.grafico-linea.eq-ligier-1994-b { stroke: var(--eq-ligier-1994-b); }
+.grafico-punto.eq-ligier-1994-b, .grafico-punto-recortado.eq-ligier-1994-b { fill: var(--eq-ligier-1994-b); }
+.chip-comparativa.eq-ligier-1994-b .chip-swatch { background: var(--eq-ligier-1994-b); }
+.grafico-linea.eq-ligier-1995-a { stroke: var(--eq-ligier-1995-a); }
+.grafico-punto.eq-ligier-1995-a, .grafico-punto-recortado.eq-ligier-1995-a { fill: var(--eq-ligier-1995-a); }
+.chip-comparativa.eq-ligier-1995-a .chip-swatch { background: var(--eq-ligier-1995-a); }
+.grafico-linea.eq-ligier-1995-b { stroke: var(--eq-ligier-1995-b); }
+.grafico-punto.eq-ligier-1995-b, .grafico-punto-recortado.eq-ligier-1995-b { fill: var(--eq-ligier-1995-b); }
+.chip-comparativa.eq-ligier-1995-b .chip-swatch { background: var(--eq-ligier-1995-b); }
+.grafico-linea.eq-minardi-1994-a { stroke: var(--eq-minardi-1994-a); }
+.grafico-punto.eq-minardi-1994-a, .grafico-punto-recortado.eq-minardi-1994-a { fill: var(--eq-minardi-1994-a); }
+.chip-comparativa.eq-minardi-1994-a .chip-swatch { background: var(--eq-minardi-1994-a); }
+.grafico-linea.eq-minardi-1994-b { stroke: var(--eq-minardi-1994-b); }
+.grafico-punto.eq-minardi-1994-b, .grafico-punto-recortado.eq-minardi-1994-b { fill: var(--eq-minardi-1994-b); }
+.chip-comparativa.eq-minardi-1994-b .chip-swatch { background: var(--eq-minardi-1994-b); }
+.grafico-linea.eq-minardi-1995-a { stroke: var(--eq-minardi-1995-a); }
+.grafico-punto.eq-minardi-1995-a, .grafico-punto-recortado.eq-minardi-1995-a { fill: var(--eq-minardi-1995-a); }
+.chip-comparativa.eq-minardi-1995-a .chip-swatch { background: var(--eq-minardi-1995-a); }
+.grafico-linea.eq-minardi-1995-b { stroke: var(--eq-minardi-1995-b); }
+.grafico-punto.eq-minardi-1995-b, .grafico-punto-recortado.eq-minardi-1995-b { fill: var(--eq-minardi-1995-b); }
+.chip-comparativa.eq-minardi-1995-b .chip-swatch { background: var(--eq-minardi-1995-b); }
+.grafico-linea.eq-sauber-1994-a { stroke: var(--eq-sauber-1994-a); }
+.grafico-punto.eq-sauber-1994-a, .grafico-punto-recortado.eq-sauber-1994-a { fill: var(--eq-sauber-1994-a); }
+.chip-comparativa.eq-sauber-1994-a .chip-swatch { background: var(--eq-sauber-1994-a); }
+.grafico-linea.eq-sauber-1994-b { stroke: var(--eq-sauber-1994-b); }
+.grafico-punto.eq-sauber-1994-b, .grafico-punto-recortado.eq-sauber-1994-b { fill: var(--eq-sauber-1994-b); }
+.chip-comparativa.eq-sauber-1994-b .chip-swatch { background: var(--eq-sauber-1994-b); }
+.grafico-linea.eq-sauber-1995-a { stroke: var(--eq-sauber-1995-a); }
+.grafico-punto.eq-sauber-1995-a, .grafico-punto-recortado.eq-sauber-1995-a { fill: var(--eq-sauber-1995-a); }
+.chip-comparativa.eq-sauber-1995-a .chip-swatch { background: var(--eq-sauber-1995-a); }
+.grafico-linea.eq-sauber-1995-b { stroke: var(--eq-sauber-1995-b); }
+.grafico-punto.eq-sauber-1995-b, .grafico-punto-recortado.eq-sauber-1995-b { fill: var(--eq-sauber-1995-b); }
+.chip-comparativa.eq-sauber-1995-b .chip-swatch { background: var(--eq-sauber-1995-b); }
+.grafico-linea.eq-pacific-1994-a { stroke: var(--eq-pacific-1994-a); }
+.grafico-punto.eq-pacific-1994-a, .grafico-punto-recortado.eq-pacific-1994-a { fill: var(--eq-pacific-1994-a); }
+.chip-comparativa.eq-pacific-1994-a .chip-swatch { background: var(--eq-pacific-1994-a); }
+.grafico-linea.eq-pacific-1994-b { stroke: var(--eq-pacific-1994-b); }
+.grafico-punto.eq-pacific-1994-b, .grafico-punto-recortado.eq-pacific-1994-b { fill: var(--eq-pacific-1994-b); }
+.chip-comparativa.eq-pacific-1994-b .chip-swatch { background: var(--eq-pacific-1994-b); }
+.grafico-linea.eq-pacific-1995-a { stroke: var(--eq-pacific-1995-a); }
+.grafico-punto.eq-pacific-1995-a, .grafico-punto-recortado.eq-pacific-1995-a { fill: var(--eq-pacific-1995-a); }
+.chip-comparativa.eq-pacific-1995-a .chip-swatch { background: var(--eq-pacific-1995-a); }
+.grafico-linea.eq-pacific-1995-b { stroke: var(--eq-pacific-1995-b); }
+.grafico-punto.eq-pacific-1995-b, .grafico-punto-recortado.eq-pacific-1995-b { fill: var(--eq-pacific-1995-b); }
+.chip-comparativa.eq-pacific-1995-b .chip-swatch { background: var(--eq-pacific-1995-b); }
+.grafico-linea.eq-forti-1995-a { stroke: var(--eq-forti-1995-a); }
+.grafico-punto.eq-forti-1995-a, .grafico-punto-recortado.eq-forti-1995-a { fill: var(--eq-forti-1995-a); }
+.chip-comparativa.eq-forti-1995-a .chip-swatch { background: var(--eq-forti-1995-a); }
+.grafico-linea.eq-forti-1995-b { stroke: var(--eq-forti-1995-b); }
+.grafico-punto.eq-forti-1995-b, .grafico-punto-recortado.eq-forti-1995-b { fill: var(--eq-forti-1995-b); }
+.chip-comparativa.eq-forti-1995-b .chip-swatch { background: var(--eq-forti-1995-b); }
+.grafico-linea.eq-mclaren-2000-a { stroke: var(--eq-mclaren-2000-a); }
+.grafico-punto.eq-mclaren-2000-a, .grafico-punto-recortado.eq-mclaren-2000-a { fill: var(--eq-mclaren-2000-a); }
+.chip-comparativa.eq-mclaren-2000-a .chip-swatch { background: var(--eq-mclaren-2000-a); }
+.grafico-linea.eq-mclaren-2000-b { stroke: var(--eq-mclaren-2000-b); }
+.grafico-punto.eq-mclaren-2000-b, .grafico-punto-recortado.eq-mclaren-2000-b { fill: var(--eq-mclaren-2000-b); }
+.chip-comparativa.eq-mclaren-2000-b .chip-swatch { background: var(--eq-mclaren-2000-b); }
+.grafico-linea.eq-williams-2000-a { stroke: var(--eq-williams-2000-a); }
+.grafico-punto.eq-williams-2000-a, .grafico-punto-recortado.eq-williams-2000-a { fill: var(--eq-williams-2000-a); }
+.chip-comparativa.eq-williams-2000-a .chip-swatch { background: var(--eq-williams-2000-a); }
+.grafico-linea.eq-williams-2000-b { stroke: var(--eq-williams-2000-b); }
+.grafico-punto.eq-williams-2000-b, .grafico-punto-recortado.eq-williams-2000-b { fill: var(--eq-williams-2000-b); }
+.chip-comparativa.eq-williams-2000-b .chip-swatch { background: var(--eq-williams-2000-b); }
+.grafico-linea.eq-bar-2000-a { stroke: var(--eq-bar-2000-a); }
+.grafico-punto.eq-bar-2000-a, .grafico-punto-recortado.eq-bar-2000-a { fill: var(--eq-bar-2000-a); }
+.chip-comparativa.eq-bar-2000-a .chip-swatch { background: var(--eq-bar-2000-a); }
+.grafico-linea.eq-bar-2000-b { stroke: var(--eq-bar-2000-b); }
+.grafico-punto.eq-bar-2000-b, .grafico-punto-recortado.eq-bar-2000-b { fill: var(--eq-bar-2000-b); }
+.chip-comparativa.eq-bar-2000-b .chip-swatch { background: var(--eq-bar-2000-b); }
+.grafico-linea.eq-jaguar-2000-a { stroke: var(--eq-jaguar-2000-a); }
+.grafico-punto.eq-jaguar-2000-a, .grafico-punto-recortado.eq-jaguar-2000-a { fill: var(--eq-jaguar-2000-a); }
+.chip-comparativa.eq-jaguar-2000-a .chip-swatch { background: var(--eq-jaguar-2000-a); }
+.grafico-linea.eq-jaguar-2000-b { stroke: var(--eq-jaguar-2000-b); }
+.grafico-punto.eq-jaguar-2000-b, .grafico-punto-recortado.eq-jaguar-2000-b { fill: var(--eq-jaguar-2000-b); }
+.chip-comparativa.eq-jaguar-2000-b .chip-swatch { background: var(--eq-jaguar-2000-b); }
+.grafico-linea.eq-jordan-2000-a { stroke: var(--eq-jordan-2000-a); }
+.grafico-punto.eq-jordan-2000-a, .grafico-punto-recortado.eq-jordan-2000-a { fill: var(--eq-jordan-2000-a); }
+.chip-comparativa.eq-jordan-2000-a .chip-swatch { background: var(--eq-jordan-2000-a); }
+.grafico-linea.eq-jordan-2000-b { stroke: var(--eq-jordan-2000-b); }
+.grafico-punto.eq-jordan-2000-b, .grafico-punto-recortado.eq-jordan-2000-b { fill: var(--eq-jordan-2000-b); }
+.chip-comparativa.eq-jordan-2000-b .chip-swatch { background: var(--eq-jordan-2000-b); }
+.grafico-linea.eq-benetton-2000-a { stroke: var(--eq-benetton-2000-a); }
+.grafico-punto.eq-benetton-2000-a, .grafico-punto-recortado.eq-benetton-2000-a { fill: var(--eq-benetton-2000-a); }
+.chip-comparativa.eq-benetton-2000-a .chip-swatch { background: var(--eq-benetton-2000-a); }
+.grafico-linea.eq-benetton-2000-b { stroke: var(--eq-benetton-2000-b); }
+.grafico-punto.eq-benetton-2000-b, .grafico-punto-recortado.eq-benetton-2000-b { fill: var(--eq-benetton-2000-b); }
+.chip-comparativa.eq-benetton-2000-b .chip-swatch { background: var(--eq-benetton-2000-b); }
+.grafico-linea.eq-prost-2000-a { stroke: var(--eq-prost-2000-a); }
+.grafico-punto.eq-prost-2000-a, .grafico-punto-recortado.eq-prost-2000-a { fill: var(--eq-prost-2000-a); }
+.chip-comparativa.eq-prost-2000-a .chip-swatch { background: var(--eq-prost-2000-a); }
+.grafico-linea.eq-prost-2000-b { stroke: var(--eq-prost-2000-b); }
+.grafico-punto.eq-prost-2000-b, .grafico-punto-recortado.eq-prost-2000-b { fill: var(--eq-prost-2000-b); }
+.chip-comparativa.eq-prost-2000-b .chip-swatch { background: var(--eq-prost-2000-b); }
+.grafico-linea.eq-sauber-1998-a { stroke: var(--eq-sauber-1998-a); }
+.grafico-punto.eq-sauber-1998-a, .grafico-punto-recortado.eq-sauber-1998-a { fill: var(--eq-sauber-1998-a); }
+.chip-comparativa.eq-sauber-1998-a .chip-swatch { background: var(--eq-sauber-1998-a); }
+.grafico-linea.eq-sauber-1998-b { stroke: var(--eq-sauber-1998-b); }
+.grafico-punto.eq-sauber-1998-b, .grafico-punto-recortado.eq-sauber-1998-b { fill: var(--eq-sauber-1998-b); }
+.chip-comparativa.eq-sauber-1998-b .chip-swatch { background: var(--eq-sauber-1998-b); }
+.grafico-linea.eq-arrows-2000-a { stroke: var(--eq-arrows-2000-a); }
+.grafico-punto.eq-arrows-2000-a, .grafico-punto-recortado.eq-arrows-2000-a { fill: var(--eq-arrows-2000-a); }
+.chip-comparativa.eq-arrows-2000-a .chip-swatch { background: var(--eq-arrows-2000-a); }
+.grafico-linea.eq-arrows-2000-b { stroke: var(--eq-arrows-2000-b); }
+.grafico-punto.eq-arrows-2000-b, .grafico-punto-recortado.eq-arrows-2000-b { fill: var(--eq-arrows-2000-b); }
+.chip-comparativa.eq-arrows-2000-b .chip-swatch { background: var(--eq-arrows-2000-b); }
+.grafico-linea.eq-minardi-2000-a { stroke: var(--eq-minardi-2000-a); }
+.grafico-punto.eq-minardi-2000-a, .grafico-punto-recortado.eq-minardi-2000-a { fill: var(--eq-minardi-2000-a); }
+.chip-comparativa.eq-minardi-2000-a .chip-swatch { background: var(--eq-minardi-2000-a); }
+.grafico-linea.eq-minardi-2000-b { stroke: var(--eq-minardi-2000-b); }
+.grafico-punto.eq-minardi-2000-b, .grafico-punto-recortado.eq-minardi-2000-b { fill: var(--eq-minardi-2000-b); }
+.chip-comparativa.eq-minardi-2000-b .chip-swatch { background: var(--eq-minardi-2000-b); }
+.grafico-linea.eq-minardi-2004-a { stroke: var(--eq-minardi-2004-a); }
+.grafico-punto.eq-minardi-2004-a, .grafico-punto-recortado.eq-minardi-2004-a { fill: var(--eq-minardi-2004-a); }
+.chip-comparativa.eq-minardi-2004-a .chip-swatch { background: var(--eq-minardi-2004-a); }
+.grafico-linea.eq-minardi-2004-b { stroke: var(--eq-minardi-2004-b); }
+.grafico-punto.eq-minardi-2004-b, .grafico-punto-recortado.eq-minardi-2004-b { fill: var(--eq-minardi-2004-b); }
+.chip-comparativa.eq-minardi-2004-b .chip-swatch { background: var(--eq-minardi-2004-b); }
+.grafico-linea.eq-sauber-2004-a { stroke: var(--eq-sauber-2004-a); }
+.grafico-punto.eq-sauber-2004-a, .grafico-punto-recortado.eq-sauber-2004-a { fill: var(--eq-sauber-2004-a); }
+.chip-comparativa.eq-sauber-2004-a .chip-swatch { background: var(--eq-sauber-2004-a); }
+.grafico-linea.eq-sauber-2004-b { stroke: var(--eq-sauber-2004-b); }
+.grafico-punto.eq-sauber-2004-b, .grafico-punto-recortado.eq-sauber-2004-b { fill: var(--eq-sauber-2004-b); }
+.chip-comparativa.eq-sauber-2004-b .chip-swatch { background: var(--eq-sauber-2004-b); }
+.grafico-linea.eq-renault-2004-a { stroke: var(--eq-renault-2004-a); }
+.grafico-punto.eq-renault-2004-a, .grafico-punto-recortado.eq-renault-2004-a { fill: var(--eq-renault-2004-a); }
+.chip-comparativa.eq-renault-2004-a .chip-swatch { background: var(--eq-renault-2004-a); }
+.grafico-linea.eq-renault-2004-b { stroke: var(--eq-renault-2004-b); }
+.grafico-punto.eq-renault-2004-b, .grafico-punto-recortado.eq-renault-2004-b { fill: var(--eq-renault-2004-b); }
+.chip-comparativa.eq-renault-2004-b .chip-swatch { background: var(--eq-renault-2004-b); }
+.grafico-linea.eq-toyota-2004-a { stroke: var(--eq-toyota-2004-a); }
+.grafico-punto.eq-toyota-2004-a, .grafico-punto-recortado.eq-toyota-2004-a { fill: var(--eq-toyota-2004-a); }
+.chip-comparativa.eq-toyota-2004-a .chip-swatch { background: var(--eq-toyota-2004-a); }
+.grafico-linea.eq-toyota-2004-b { stroke: var(--eq-toyota-2004-b); }
+.grafico-punto.eq-toyota-2004-b, .grafico-punto-recortado.eq-toyota-2004-b { fill: var(--eq-toyota-2004-b); }
+.chip-comparativa.eq-toyota-2004-b .chip-swatch { background: var(--eq-toyota-2004-b); }
+.grafico-linea.eq-arrows-1997-a { stroke: var(--eq-arrows-1997-a); }
+.grafico-punto.eq-arrows-1997-a, .grafico-punto-recortado.eq-arrows-1997-a { fill: var(--eq-arrows-1997-a); }
+.chip-comparativa.eq-arrows-1997-a .chip-swatch { background: var(--eq-arrows-1997-a); }
+.grafico-linea.eq-arrows-1997-b { stroke: var(--eq-arrows-1997-b); }
+.grafico-punto.eq-arrows-1997-b, .grafico-punto-recortado.eq-arrows-1997-b { fill: var(--eq-arrows-1997-b); }
+.chip-comparativa.eq-arrows-1997-b .chip-swatch { background: var(--eq-arrows-1997-b); }
+.grafico-linea.eq-williams-1997-a { stroke: var(--eq-williams-1997-a); }
+.grafico-punto.eq-williams-1997-a, .grafico-punto-recortado.eq-williams-1997-a { fill: var(--eq-williams-1997-a); }
+.chip-comparativa.eq-williams-1997-a .chip-swatch { background: var(--eq-williams-1997-a); }
+.grafico-linea.eq-williams-1997-b { stroke: var(--eq-williams-1997-b); }
+.grafico-punto.eq-williams-1997-b, .grafico-punto-recortado.eq-williams-1997-b { fill: var(--eq-williams-1997-b); }
+.chip-comparativa.eq-williams-1997-b .chip-swatch { background: var(--eq-williams-1997-b); }
+.grafico-linea.eq-benetton-1997-a { stroke: var(--eq-benetton-1997-a); }
+.grafico-punto.eq-benetton-1997-a, .grafico-punto-recortado.eq-benetton-1997-a { fill: var(--eq-benetton-1997-a); }
+.chip-comparativa.eq-benetton-1997-a .chip-swatch { background: var(--eq-benetton-1997-a); }
+.grafico-linea.eq-benetton-1997-b { stroke: var(--eq-benetton-1997-b); }
+.grafico-punto.eq-benetton-1997-b, .grafico-punto-recortado.eq-benetton-1997-b { fill: var(--eq-benetton-1997-b); }
+.chip-comparativa.eq-benetton-1997-b .chip-swatch { background: var(--eq-benetton-1997-b); }
+.grafico-linea.eq-mclaren-1997-a { stroke: var(--eq-mclaren-1997-a); }
+.grafico-punto.eq-mclaren-1997-a, .grafico-punto-recortado.eq-mclaren-1997-a { fill: var(--eq-mclaren-1997-a); }
+.chip-comparativa.eq-mclaren-1997-a .chip-swatch { background: var(--eq-mclaren-1997-a); }
+.grafico-linea.eq-mclaren-1997-b { stroke: var(--eq-mclaren-1997-b); }
+.grafico-punto.eq-mclaren-1997-b, .grafico-punto-recortado.eq-mclaren-1997-b { fill: var(--eq-mclaren-1997-b); }
+.chip-comparativa.eq-mclaren-1997-b .chip-swatch { background: var(--eq-mclaren-1997-b); }
+.grafico-linea.eq-jordan-1997-a { stroke: var(--eq-jordan-1997-a); }
+.grafico-punto.eq-jordan-1997-a, .grafico-punto-recortado.eq-jordan-1997-a { fill: var(--eq-jordan-1997-a); }
+.chip-comparativa.eq-jordan-1997-a .chip-swatch { background: var(--eq-jordan-1997-a); }
+.grafico-linea.eq-jordan-1997-b { stroke: var(--eq-jordan-1997-b); }
+.grafico-punto.eq-jordan-1997-b, .grafico-punto-recortado.eq-jordan-1997-b { fill: var(--eq-jordan-1997-b); }
+.chip-comparativa.eq-jordan-1997-b .chip-swatch { background: var(--eq-jordan-1997-b); }
+.grafico-linea.eq-prost-1997-a { stroke: var(--eq-prost-1997-a); }
+.grafico-punto.eq-prost-1997-a, .grafico-punto-recortado.eq-prost-1997-a { fill: var(--eq-prost-1997-a); }
+.chip-comparativa.eq-prost-1997-a .chip-swatch { background: var(--eq-prost-1997-a); }
+.grafico-linea.eq-prost-1997-b { stroke: var(--eq-prost-1997-b); }
+.grafico-punto.eq-prost-1997-b, .grafico-punto-recortado.eq-prost-1997-b { fill: var(--eq-prost-1997-b); }
+.chip-comparativa.eq-prost-1997-b .chip-swatch { background: var(--eq-prost-1997-b); }
+.grafico-linea.eq-sauber-1997-a { stroke: var(--eq-sauber-1997-a); }
+.grafico-punto.eq-sauber-1997-a, .grafico-punto-recortado.eq-sauber-1997-a { fill: var(--eq-sauber-1997-a); }
+.chip-comparativa.eq-sauber-1997-a .chip-swatch { background: var(--eq-sauber-1997-a); }
+.grafico-linea.eq-sauber-1997-b { stroke: var(--eq-sauber-1997-b); }
+.grafico-punto.eq-sauber-1997-b, .grafico-punto-recortado.eq-sauber-1997-b { fill: var(--eq-sauber-1997-b); }
+.chip-comparativa.eq-sauber-1997-b .chip-swatch { background: var(--eq-sauber-1997-b); }
+.grafico-linea.eq-tyrrell-1997-a { stroke: var(--eq-tyrrell-1997-a); }
+.grafico-punto.eq-tyrrell-1997-a, .grafico-punto-recortado.eq-tyrrell-1997-a { fill: var(--eq-tyrrell-1997-a); }
+.chip-comparativa.eq-tyrrell-1997-a .chip-swatch { background: var(--eq-tyrrell-1997-a); }
+.grafico-linea.eq-tyrrell-1997-b { stroke: var(--eq-tyrrell-1997-b); }
+.grafico-punto.eq-tyrrell-1997-b, .grafico-punto-recortado.eq-tyrrell-1997-b { fill: var(--eq-tyrrell-1997-b); }
+.chip-comparativa.eq-tyrrell-1997-b .chip-swatch { background: var(--eq-tyrrell-1997-b); }
+.grafico-linea.eq-minardi-1997-a { stroke: var(--eq-minardi-1997-a); }
+.grafico-punto.eq-minardi-1997-a, .grafico-punto-recortado.eq-minardi-1997-a { fill: var(--eq-minardi-1997-a); }
+.chip-comparativa.eq-minardi-1997-a .chip-swatch { background: var(--eq-minardi-1997-a); }
+.grafico-linea.eq-minardi-1997-b { stroke: var(--eq-minardi-1997-b); }
+.grafico-punto.eq-minardi-1997-b, .grafico-punto-recortado.eq-minardi-1997-b { fill: var(--eq-minardi-1997-b); }
+.chip-comparativa.eq-minardi-1997-b .chip-swatch { background: var(--eq-minardi-1997-b); }
+.grafico-linea.eq-stewart-1997-a { stroke: var(--eq-stewart-1997-a); }
+.grafico-punto.eq-stewart-1997-a, .grafico-punto-recortado.eq-stewart-1997-a { fill: var(--eq-stewart-1997-a); }
+.chip-comparativa.eq-stewart-1997-a .chip-swatch { background: var(--eq-stewart-1997-a); }
+.grafico-linea.eq-stewart-1997-b { stroke: var(--eq-stewart-1997-b); }
+.grafico-punto.eq-stewart-1997-b, .grafico-punto-recortado.eq-stewart-1997-b { fill: var(--eq-stewart-1997-b); }
+.chip-comparativa.eq-stewart-1997-b .chip-swatch { background: var(--eq-stewart-1997-b); }
+.grafico-linea.eq-benetton-1996-a { stroke: var(--eq-benetton-1996-a); }
+.grafico-punto.eq-benetton-1996-a, .grafico-punto-recortado.eq-benetton-1996-a { fill: var(--eq-benetton-1996-a); }
+.chip-comparativa.eq-benetton-1996-a .chip-swatch { background: var(--eq-benetton-1996-a); }
+.grafico-linea.eq-benetton-1996-b { stroke: var(--eq-benetton-1996-b); }
+.grafico-punto.eq-benetton-1996-b, .grafico-punto-recortado.eq-benetton-1996-b { fill: var(--eq-benetton-1996-b); }
+.chip-comparativa.eq-benetton-1996-b .chip-swatch { background: var(--eq-benetton-1996-b); }
+.grafico-linea.eq-williams-1996-a { stroke: var(--eq-williams-1996-a); }
+.grafico-punto.eq-williams-1996-a, .grafico-punto-recortado.eq-williams-1996-a { fill: var(--eq-williams-1996-a); }
+.chip-comparativa.eq-williams-1996-a .chip-swatch { background: var(--eq-williams-1996-a); }
+.grafico-linea.eq-williams-1996-b { stroke: var(--eq-williams-1996-b); }
+.grafico-punto.eq-williams-1996-b, .grafico-punto-recortado.eq-williams-1996-b { fill: var(--eq-williams-1996-b); }
+.chip-comparativa.eq-williams-1996-b .chip-swatch { background: var(--eq-williams-1996-b); }
+.grafico-linea.eq-mclaren-1996-a { stroke: var(--eq-mclaren-1996-a); }
+.grafico-punto.eq-mclaren-1996-a, .grafico-punto-recortado.eq-mclaren-1996-a { fill: var(--eq-mclaren-1996-a); }
+.chip-comparativa.eq-mclaren-1996-a .chip-swatch { background: var(--eq-mclaren-1996-a); }
+.grafico-linea.eq-mclaren-1996-b { stroke: var(--eq-mclaren-1996-b); }
+.grafico-punto.eq-mclaren-1996-b, .grafico-punto-recortado.eq-mclaren-1996-b { fill: var(--eq-mclaren-1996-b); }
+.chip-comparativa.eq-mclaren-1996-b .chip-swatch { background: var(--eq-mclaren-1996-b); }
+.grafico-linea.eq-ligier-1996-a { stroke: var(--eq-ligier-1996-a); }
+.grafico-punto.eq-ligier-1996-a, .grafico-punto-recortado.eq-ligier-1996-a { fill: var(--eq-ligier-1996-a); }
+.chip-comparativa.eq-ligier-1996-a .chip-swatch { background: var(--eq-ligier-1996-a); }
+.grafico-linea.eq-ligier-1996-b { stroke: var(--eq-ligier-1996-b); }
+.grafico-punto.eq-ligier-1996-b, .grafico-punto-recortado.eq-ligier-1996-b { fill: var(--eq-ligier-1996-b); }
+.chip-comparativa.eq-ligier-1996-b .chip-swatch { background: var(--eq-ligier-1996-b); }
+.grafico-linea.eq-jordan-1996-a { stroke: var(--eq-jordan-1996-a); }
+.grafico-punto.eq-jordan-1996-a, .grafico-punto-recortado.eq-jordan-1996-a { fill: var(--eq-jordan-1996-a); }
+.chip-comparativa.eq-jordan-1996-a .chip-swatch { background: var(--eq-jordan-1996-a); }
+.grafico-linea.eq-jordan-1996-b { stroke: var(--eq-jordan-1996-b); }
+.grafico-punto.eq-jordan-1996-b, .grafico-punto-recortado.eq-jordan-1996-b { fill: var(--eq-jordan-1996-b); }
+.chip-comparativa.eq-jordan-1996-b .chip-swatch { background: var(--eq-jordan-1996-b); }
+.grafico-linea.eq-sauber-1996-a { stroke: var(--eq-sauber-1996-a); }
+.grafico-punto.eq-sauber-1996-a, .grafico-punto-recortado.eq-sauber-1996-a { fill: var(--eq-sauber-1996-a); }
+.chip-comparativa.eq-sauber-1996-a .chip-swatch { background: var(--eq-sauber-1996-a); }
+.grafico-linea.eq-sauber-1996-b { stroke: var(--eq-sauber-1996-b); }
+.grafico-punto.eq-sauber-1996-b, .grafico-punto-recortado.eq-sauber-1996-b { fill: var(--eq-sauber-1996-b); }
+.chip-comparativa.eq-sauber-1996-b .chip-swatch { background: var(--eq-sauber-1996-b); }
+.grafico-linea.eq-footwork-1996-a { stroke: var(--eq-footwork-1996-a); }
+.grafico-punto.eq-footwork-1996-a, .grafico-punto-recortado.eq-footwork-1996-a { fill: var(--eq-footwork-1996-a); }
+.chip-comparativa.eq-footwork-1996-a .chip-swatch { background: var(--eq-footwork-1996-a); }
+.grafico-linea.eq-footwork-1996-b { stroke: var(--eq-footwork-1996-b); }
+.grafico-punto.eq-footwork-1996-b, .grafico-punto-recortado.eq-footwork-1996-b { fill: var(--eq-footwork-1996-b); }
+.chip-comparativa.eq-footwork-1996-b .chip-swatch { background: var(--eq-footwork-1996-b); }
+.grafico-linea.eq-tyrrell-1996-a { stroke: var(--eq-tyrrell-1996-a); }
+.grafico-punto.eq-tyrrell-1996-a, .grafico-punto-recortado.eq-tyrrell-1996-a { fill: var(--eq-tyrrell-1996-a); }
+.chip-comparativa.eq-tyrrell-1996-a .chip-swatch { background: var(--eq-tyrrell-1996-a); }
+.grafico-linea.eq-tyrrell-1996-b { stroke: var(--eq-tyrrell-1996-b); }
+.grafico-punto.eq-tyrrell-1996-b, .grafico-punto-recortado.eq-tyrrell-1996-b { fill: var(--eq-tyrrell-1996-b); }
+.chip-comparativa.eq-tyrrell-1996-b .chip-swatch { background: var(--eq-tyrrell-1996-b); }
+.grafico-linea.eq-forti-1996-a { stroke: var(--eq-forti-1996-a); }
+.grafico-punto.eq-forti-1996-a, .grafico-punto-recortado.eq-forti-1996-a { fill: var(--eq-forti-1996-a); }
+.chip-comparativa.eq-forti-1996-a .chip-swatch { background: var(--eq-forti-1996-a); }
+.grafico-linea.eq-forti-1996-b { stroke: var(--eq-forti-1996-b); }
+.grafico-punto.eq-forti-1996-b, .grafico-punto-recortado.eq-forti-1996-b { fill: var(--eq-forti-1996-b); }
+.chip-comparativa.eq-forti-1996-b .chip-swatch { background: var(--eq-forti-1996-b); }
+.grafico-linea.eq-minardi-1996-a { stroke: var(--eq-minardi-1996-a); }
+.grafico-punto.eq-minardi-1996-a, .grafico-punto-recortado.eq-minardi-1996-a { fill: var(--eq-minardi-1996-a); }
+.chip-comparativa.eq-minardi-1996-a .chip-swatch { background: var(--eq-minardi-1996-a); }
+.grafico-linea.eq-minardi-1996-b { stroke: var(--eq-minardi-1996-b); }
+.grafico-punto.eq-minardi-1996-b, .grafico-punto-recortado.eq-minardi-1996-b { fill: var(--eq-minardi-1996-b); }
+.chip-comparativa.eq-minardi-1996-b .chip-swatch { background: var(--eq-minardi-1996-b); }
+.grafico-linea.eq-williams-1998-a { stroke: var(--eq-williams-1998-a); }
+.grafico-punto.eq-williams-1998-a, .grafico-punto-recortado.eq-williams-1998-a { fill: var(--eq-williams-1998-a); }
+.chip-comparativa.eq-williams-1998-a .chip-swatch { background: var(--eq-williams-1998-a); }
+.grafico-linea.eq-williams-1998-b { stroke: var(--eq-williams-1998-b); }
+.grafico-punto.eq-williams-1998-b, .grafico-punto-recortado.eq-williams-1998-b { fill: var(--eq-williams-1998-b); }
+.chip-comparativa.eq-williams-1998-b .chip-swatch { background: var(--eq-williams-1998-b); }
+.grafico-linea.eq-benetton-1998-a { stroke: var(--eq-benetton-1998-a); }
+.grafico-punto.eq-benetton-1998-a, .grafico-punto-recortado.eq-benetton-1998-a { fill: var(--eq-benetton-1998-a); }
+.chip-comparativa.eq-benetton-1998-a .chip-swatch { background: var(--eq-benetton-1998-a); }
+.grafico-linea.eq-benetton-1998-b { stroke: var(--eq-benetton-1998-b); }
+.grafico-punto.eq-benetton-1998-b, .grafico-punto-recortado.eq-benetton-1998-b { fill: var(--eq-benetton-1998-b); }
+.chip-comparativa.eq-benetton-1998-b .chip-swatch { background: var(--eq-benetton-1998-b); }
+.grafico-linea.eq-mclaren-1998-a { stroke: var(--eq-mclaren-1998-a); }
+.grafico-punto.eq-mclaren-1998-a, .grafico-punto-recortado.eq-mclaren-1998-a { fill: var(--eq-mclaren-1998-a); }
+.chip-comparativa.eq-mclaren-1998-a .chip-swatch { background: var(--eq-mclaren-1998-a); }
+.grafico-linea.eq-mclaren-1998-b { stroke: var(--eq-mclaren-1998-b); }
+.grafico-punto.eq-mclaren-1998-b, .grafico-punto-recortado.eq-mclaren-1998-b { fill: var(--eq-mclaren-1998-b); }
+.chip-comparativa.eq-mclaren-1998-b .chip-swatch { background: var(--eq-mclaren-1998-b); }
+.grafico-linea.eq-jordan-1998-a { stroke: var(--eq-jordan-1998-a); }
+.grafico-punto.eq-jordan-1998-a, .grafico-punto-recortado.eq-jordan-1998-a { fill: var(--eq-jordan-1998-a); }
+.chip-comparativa.eq-jordan-1998-a .chip-swatch { background: var(--eq-jordan-1998-a); }
+.grafico-linea.eq-jordan-1998-b { stroke: var(--eq-jordan-1998-b); }
+.grafico-punto.eq-jordan-1998-b, .grafico-punto-recortado.eq-jordan-1998-b { fill: var(--eq-jordan-1998-b); }
+.chip-comparativa.eq-jordan-1998-b .chip-swatch { background: var(--eq-jordan-1998-b); }
+.grafico-linea.eq-prost-1998-a { stroke: var(--eq-prost-1998-a); }
+.grafico-punto.eq-prost-1998-a, .grafico-punto-recortado.eq-prost-1998-a { fill: var(--eq-prost-1998-a); }
+.chip-comparativa.eq-prost-1998-a .chip-swatch { background: var(--eq-prost-1998-a); }
+.grafico-linea.eq-prost-1998-b { stroke: var(--eq-prost-1998-b); }
+.grafico-punto.eq-prost-1998-b, .grafico-punto-recortado.eq-prost-1998-b { fill: var(--eq-prost-1998-b); }
+.chip-comparativa.eq-prost-1998-b .chip-swatch { background: var(--eq-prost-1998-b); }
+.grafico-linea.eq-arrows-1998-a { stroke: var(--eq-arrows-1998-a); }
+.grafico-punto.eq-arrows-1998-a, .grafico-punto-recortado.eq-arrows-1998-a { fill: var(--eq-arrows-1998-a); }
+.chip-comparativa.eq-arrows-1998-a .chip-swatch { background: var(--eq-arrows-1998-a); }
+.grafico-linea.eq-arrows-1998-b { stroke: var(--eq-arrows-1998-b); }
+.grafico-punto.eq-arrows-1998-b, .grafico-punto-recortado.eq-arrows-1998-b { fill: var(--eq-arrows-1998-b); }
+.chip-comparativa.eq-arrows-1998-b .chip-swatch { background: var(--eq-arrows-1998-b); }
+.grafico-linea.eq-arrows-1999-a { stroke: var(--eq-arrows-1999-a); }
+.grafico-punto.eq-arrows-1999-a, .grafico-punto-recortado.eq-arrows-1999-a { fill: var(--eq-arrows-1999-a); }
+.chip-comparativa.eq-arrows-1999-a .chip-swatch { background: var(--eq-arrows-1999-a); }
+.grafico-linea.eq-arrows-1999-b { stroke: var(--eq-arrows-1999-b); }
+.grafico-punto.eq-arrows-1999-b, .grafico-punto-recortado.eq-arrows-1999-b { fill: var(--eq-arrows-1999-b); }
+.chip-comparativa.eq-arrows-1999-b .chip-swatch { background: var(--eq-arrows-1999-b); }
+.grafico-linea.eq-stewart-1998-a { stroke: var(--eq-stewart-1998-a); }
+.grafico-punto.eq-stewart-1998-a, .grafico-punto-recortado.eq-stewart-1998-a { fill: var(--eq-stewart-1998-a); }
+.chip-comparativa.eq-stewart-1998-a .chip-swatch { background: var(--eq-stewart-1998-a); }
+.grafico-linea.eq-stewart-1998-b { stroke: var(--eq-stewart-1998-b); }
+.grafico-punto.eq-stewart-1998-b, .grafico-punto-recortado.eq-stewart-1998-b { fill: var(--eq-stewart-1998-b); }
+.chip-comparativa.eq-stewart-1998-b .chip-swatch { background: var(--eq-stewart-1998-b); }
+.grafico-linea.eq-tyrrell-1998-a { stroke: var(--eq-tyrrell-1998-a); }
+.grafico-punto.eq-tyrrell-1998-a, .grafico-punto-recortado.eq-tyrrell-1998-a { fill: var(--eq-tyrrell-1998-a); }
+.chip-comparativa.eq-tyrrell-1998-a .chip-swatch { background: var(--eq-tyrrell-1998-a); }
+.grafico-linea.eq-tyrrell-1998-b { stroke: var(--eq-tyrrell-1998-b); }
+.grafico-punto.eq-tyrrell-1998-b, .grafico-punto-recortado.eq-tyrrell-1998-b { fill: var(--eq-tyrrell-1998-b); }
+.chip-comparativa.eq-tyrrell-1998-b .chip-swatch { background: var(--eq-tyrrell-1998-b); }
+.grafico-linea.eq-minardi-1998-a { stroke: var(--eq-minardi-1998-a); }
+.grafico-punto.eq-minardi-1998-a, .grafico-punto-recortado.eq-minardi-1998-a { fill: var(--eq-minardi-1998-a); }
+.chip-comparativa.eq-minardi-1998-a .chip-swatch { background: var(--eq-minardi-1998-a); }
+.grafico-linea.eq-minardi-1998-b { stroke: var(--eq-minardi-1998-b); }
+.grafico-punto.eq-minardi-1998-b, .grafico-punto-recortado.eq-minardi-1998-b { fill: var(--eq-minardi-1998-b); }
+.chip-comparativa.eq-minardi-1998-b .chip-swatch { background: var(--eq-minardi-1998-b); }
+.grafico-linea.eq-bar-1999-a { stroke: var(--eq-bar-1999-a); }
+.grafico-punto.eq-bar-1999-a, .grafico-punto-recortado.eq-bar-1999-a { fill: var(--eq-bar-1999-a); }
+.chip-comparativa.eq-bar-1999-a .chip-swatch { background: var(--eq-bar-1999-a); }
+.grafico-linea.eq-bar-1999-b { stroke: var(--eq-bar-1999-b); }
+.grafico-punto.eq-bar-1999-b, .grafico-punto-recortado.eq-bar-1999-b { fill: var(--eq-bar-1999-b); }
+.chip-comparativa.eq-bar-1999-b .chip-swatch { background: var(--eq-bar-1999-b); }
+.grafico-linea.eq-benetton-2001-a { stroke: var(--eq-benetton-2001-a); }
+.grafico-punto.eq-benetton-2001-a, .grafico-punto-recortado.eq-benetton-2001-a { fill: var(--eq-benetton-2001-a); }
+.chip-comparativa.eq-benetton-2001-a .chip-swatch { background: var(--eq-benetton-2001-a); }
+.grafico-linea.eq-benetton-2001-b { stroke: var(--eq-benetton-2001-b); }
+.grafico-punto.eq-benetton-2001-b, .grafico-punto-recortado.eq-benetton-2001-b { fill: var(--eq-benetton-2001-b); }
+.chip-comparativa.eq-benetton-2001-b .chip-swatch { background: var(--eq-benetton-2001-b); }
+.grafico-linea.eq-prost-2001-a { stroke: var(--eq-prost-2001-a); }
+.grafico-punto.eq-prost-2001-a, .grafico-punto-recortado.eq-prost-2001-a { fill: var(--eq-prost-2001-a); }
+.chip-comparativa.eq-prost-2001-a .chip-swatch { background: var(--eq-prost-2001-a); }
+.grafico-linea.eq-prost-2001-b { stroke: var(--eq-prost-2001-b); }
+.grafico-punto.eq-prost-2001-b, .grafico-punto-recortado.eq-prost-2001-b { fill: var(--eq-prost-2001-b); }
+.chip-comparativa.eq-prost-2001-b .chip-swatch { background: var(--eq-prost-2001-b); }
+.grafico-linea.eq-sauber-2001-a { stroke: var(--eq-sauber-2001-a); }
+.grafico-punto.eq-sauber-2001-a, .grafico-punto-recortado.eq-sauber-2001-a { fill: var(--eq-sauber-2001-a); }
+.chip-comparativa.eq-sauber-2001-a .chip-swatch { background: var(--eq-sauber-2001-a); }
+.grafico-linea.eq-sauber-2001-b { stroke: var(--eq-sauber-2001-b); }
+.grafico-punto.eq-sauber-2001-b, .grafico-punto-recortado.eq-sauber-2001-b { fill: var(--eq-sauber-2001-b); }
+.chip-comparativa.eq-sauber-2001-b .chip-swatch { background: var(--eq-sauber-2001-b); }
+.grafico-linea.eq-minardi-2001-a { stroke: var(--eq-minardi-2001-a); }
+.grafico-punto.eq-minardi-2001-a, .grafico-punto-recortado.eq-minardi-2001-a { fill: var(--eq-minardi-2001-a); }
+.chip-comparativa.eq-minardi-2001-a .chip-swatch { background: var(--eq-minardi-2001-a); }
+.grafico-linea.eq-minardi-2001-b { stroke: var(--eq-minardi-2001-b); }
+.grafico-punto.eq-minardi-2001-b, .grafico-punto-recortado.eq-minardi-2001-b { fill: var(--eq-minardi-2001-b); }
+.chip-comparativa.eq-minardi-2001-b .chip-swatch { background: var(--eq-minardi-2001-b); }
+.grafico-linea.eq-renault-2002-a { stroke: var(--eq-renault-2002-a); }
+.grafico-punto.eq-renault-2002-a, .grafico-punto-recortado.eq-renault-2002-a { fill: var(--eq-renault-2002-a); }
+.chip-comparativa.eq-renault-2002-a .chip-swatch { background: var(--eq-renault-2002-a); }
+.grafico-linea.eq-renault-2002-b { stroke: var(--eq-renault-2002-b); }
+.grafico-punto.eq-renault-2002-b, .grafico-punto-recortado.eq-renault-2002-b { fill: var(--eq-renault-2002-b); }
+.chip-comparativa.eq-renault-2002-b .chip-swatch { background: var(--eq-renault-2002-b); }
+.grafico-linea.eq-toyota-2002-a { stroke: var(--eq-toyota-2002-a); }
+.grafico-punto.eq-toyota-2002-a, .grafico-punto-recortado.eq-toyota-2002-a { fill: var(--eq-toyota-2002-a); }
+.chip-comparativa.eq-toyota-2002-a .chip-swatch { background: var(--eq-toyota-2002-a); }
+.grafico-linea.eq-toyota-2002-b { stroke: var(--eq-toyota-2002-b); }
+.grafico-punto.eq-toyota-2002-b, .grafico-punto-recortado.eq-toyota-2002-b { fill: var(--eq-toyota-2002-b); }
+.chip-comparativa.eq-toyota-2002-b .chip-swatch { background: var(--eq-toyota-2002-b); }
+.grafico-linea.eq-arrows-2001-a { stroke: var(--eq-arrows-2001-a); }
+.grafico-punto.eq-arrows-2001-a, .grafico-punto-recortado.eq-arrows-2001-a { fill: var(--eq-arrows-2001-a); }
+.chip-comparativa.eq-arrows-2001-a .chip-swatch { background: var(--eq-arrows-2001-a); }
+.grafico-linea.eq-arrows-2001-b { stroke: var(--eq-arrows-2001-b); }
+.grafico-punto.eq-arrows-2001-b, .grafico-punto-recortado.eq-arrows-2001-b { fill: var(--eq-arrows-2001-b); }
+.chip-comparativa.eq-arrows-2001-b .chip-swatch { background: var(--eq-arrows-2001-b); }
 /* Color por categoria (boxes/SC/VSC/bandera roja), independiente de si el
    punto esta o no fuera de escala - mismos tokens que el resto del sitio
    (filas de gapchart.html/laptimes.html/laps.html), asi una vuelta de
@@ -629,6 +1055,148 @@ footer.sitio a { color: var(--text-muted); }
   --eq-marussia-b: #AE93A5;
   --eq-desconocido-a: #6B6B6B;
   --eq-desconocido-b: #AEAEAE;
+  --eq-williams-1994-a: #005090;
+  --eq-williams-1994-b: #739FC2;
+  --eq-mclaren-1994-a: #AE1C28;
+  --eq-mclaren-1994-b: #D28289;
+  --eq-benetton-1994-a: #1FA5B8;
+  --eq-benetton-1994-b: #84CED8;
+  --eq-tyrrell-1994-a: #71B5E7;
+  --eq-tyrrell-1994-b: #B1D6F2;
+  --eq-footwork-1994-a: #8962CB;
+  --eq-footwork-1994-b: #BEA9E2;
+  --eq-lotus-1994-a: #3E9B3F;
+  --eq-lotus-1994-b: #95C895;
+  --eq-larrousse-1994-a: #1E9B85;
+  --eq-larrousse-1994-b: #83C8BC;
+  --eq-simtek-1994-a: #8E40AA;
+  --eq-simtek-1994-b: #C196D0;
+  --eq-jordan-1994-a: #3060D1;
+  --eq-jordan-1994-b: #8DA8E6;
+  --eq-jordan-1995-a: #2FC4B2;
+  --eq-jordan-1995-b: #8DDFD5;
+  --eq-ligier-1994-a: #4C8FE0;
+  --eq-ligier-1994-b: #9DC1EE;
+  --eq-ligier-1995-a: #2E3EAC;
+  --eq-ligier-1995-b: #8C95D1;
+  --eq-minardi-1994-a: #F28A1E;
+  --eq-minardi-1994-b: #F8BF83;
+  --eq-minardi-1995-a: #4B4B4B;
+  --eq-minardi-1995-b: #9C9C9C;
+  --eq-sauber-1994-a: #4B4B4B;
+  --eq-sauber-1994-b: #9C9C9C;
+  --eq-sauber-1995-a: #424877;
+  --eq-sauber-1995-b: #979AB4;
+  --eq-pacific-1994-a: #9BA4AD;
+  --eq-pacific-1994-b: #C8CDD2;
+  --eq-pacific-1995-a: #3B82D4;
+  --eq-pacific-1995-b: #93BAE7;
+  --eq-forti-1995-a: #D6B203;
+  --eq-forti-1995-b: #E8D574;
+  --eq-mclaren-2000-a: #A7AEB5;
+  --eq-mclaren-2000-b: #CFD2D6;
+  --eq-williams-2000-a: #2C6498;
+  --eq-williams-2000-b: #8BAAC6;
+  --eq-bar-2000-a: #AF2826;
+  --eq-bar-2000-b: #D38988;
+  --eq-jaguar-2000-a: #0E6B3A;
+  --eq-jaguar-2000-b: #7AAE93;
+  --eq-jordan-2000-a: #E6AC00;
+  --eq-jordan-2000-b: #F1D173;
+  --eq-benetton-2000-a: #74BBEB;
+  --eq-benetton-2000-b: #B3DAF4;
+  --eq-prost-2000-a: #2D4BB9;
+  --eq-prost-2000-b: #8C9CD8;
+  --eq-sauber-1998-a: #00A1D0;
+  --eq-sauber-1998-b: #73CBE5;
+  --eq-arrows-2000-a: #F27A1A;
+  --eq-arrows-2000-b: #F8B681;
+  --eq-minardi-2000-a: #A1C200;
+  --eq-minardi-2000-b: #CBDD73;
+  --eq-minardi-2004-a: #4B4B4B;
+  --eq-minardi-2004-b: #9C9C9C;
+  --eq-sauber-2004-a: #1FA7D6;
+  --eq-sauber-2004-b: #84CFE8;
+  --eq-renault-2004-a: #266EF0;
+  --eq-renault-2004-b: #88AFF7;
+  --eq-toyota-2004-a: #D66454;
+  --eq-toyota-2004-b: #E8AAA1;
+  --eq-arrows-1997-a: #253DC1;
+  --eq-arrows-1997-b: #8794DD;
+  --eq-williams-1997-a: #095098;
+  --eq-williams-1997-b: #789FC6;
+  --eq-benetton-1997-a: #1EA5B3;
+  --eq-benetton-1997-b: #83CED5;
+  --eq-mclaren-1997-a: #A7AEB5;
+  --eq-mclaren-1997-b: #CFD2D6;
+  --eq-jordan-1997-a: #DDB000;
+  --eq-jordan-1997-b: #ECD473;
+  --eq-prost-1997-a: #4261E1;
+  --eq-prost-1997-b: #97A8EE;
+  --eq-sauber-1997-a: #19ACDB;
+  --eq-sauber-1997-b: #80D1EB;
+  --eq-tyrrell-1997-a: #4B4B4B;
+  --eq-tyrrell-1997-b: #9C9C9C;
+  --eq-minardi-1997-a: #42477A;
+  --eq-minardi-1997-b: #979AB6;
+  --eq-stewart-1997-a: #2E8B7A;
+  --eq-stewart-1997-b: #8CBFB6;
+  --eq-benetton-1996-a: #1FA5B8;
+  --eq-benetton-1996-b: #84CED8;
+  --eq-williams-1996-a: #154C92;
+  --eq-williams-1996-b: #7E9DC3;
+  --eq-mclaren-1996-a: #AE1C28;
+  --eq-mclaren-1996-b: #D28289;
+  --eq-ligier-1996-a: #3E51D0;
+  --eq-ligier-1996-b: #959FE5;
+  --eq-jordan-1996-a: #DDB000;
+  --eq-jordan-1996-b: #ECD473;
+  --eq-sauber-1996-a: #287CD5;
+  --eq-sauber-1996-b: #89B7E8;
+  --eq-footwork-1996-a: #8A5FC8;
+  --eq-footwork-1996-b: #BFA7E1;
+  --eq-tyrrell-1996-a: #79BDE4;
+  --eq-tyrrell-1996-b: #B5DBF0;
+  --eq-forti-1996-a: #BCB809;
+  --eq-forti-1996-b: #DAD878;
+  --eq-minardi-1996-a: #4B4B4B;
+  --eq-minardi-1996-b: #9C9C9C;
+  --eq-williams-1998-a: #D20045;
+  --eq-williams-1998-b: #E67399;
+  --eq-benetton-1998-a: #74BBEC;
+  --eq-benetton-1998-b: #B3DAF5;
+  --eq-mclaren-1998-a: #A7AEB5;
+  --eq-mclaren-1998-b: #CFD2D6;
+  --eq-jordan-1998-a: #DDB000;
+  --eq-jordan-1998-b: #ECD473;
+  --eq-prost-1998-a: #2D4EB8;
+  --eq-prost-1998-b: #8C9ED8;
+  --eq-arrows-1998-a: #4D4C42;
+  --eq-arrows-1998-b: #9D9D97;
+  --eq-arrows-1999-a: #4B4B4B;
+  --eq-arrows-1999-b: #9C9C9C;
+  --eq-stewart-1998-a: #2E8B7A;
+  --eq-stewart-1998-b: #8CBFB6;
+  --eq-tyrrell-1998-a: #494B54;
+  --eq-tyrrell-1998-b: #9B9CA1;
+  --eq-minardi-1998-a: #3A71C5;
+  --eq-minardi-1998-b: #93B1DF;
+  --eq-bar-1999-a: #AF2826;
+  --eq-bar-1999-b: #D38988;
+  --eq-benetton-2001-a: #73BAEB;
+  --eq-benetton-2001-b: #B2D9F4;
+  --eq-prost-2001-a: #2C4BBD;
+  --eq-prost-2001-b: #8B9CDB;
+  --eq-sauber-2001-a: #00A2CE;
+  --eq-sauber-2001-b: #73CCE4;
+  --eq-minardi-2001-a: #4B4B4B;
+  --eq-minardi-2001-b: #9C9C9C;
+  --eq-renault-2002-a: #61A9EB;
+  --eq-renault-2002-b: #A8D0F4;
+  --eq-toyota-2002-a: #D66454;
+  --eq-toyota-2002-b: #E8AAA1;
+  --eq-arrows-2001-a: #F27A1A;
+  --eq-arrows-2001-b: #F8B681;
 }
 .muestra-leyenda { display: inline-block; width: 11px; height: 11px; border-radius: 2px; vertical-align: -1px; margin-right: 5px; box-shadow: 0 0 0 1px rgba(128,128,128,0.55); }
 .muestra-safety-car { background-color: var(--page-plane); background-image: linear-gradient(var(--safety-car-bg), var(--safety-car-bg)); }
@@ -791,10 +1359,295 @@ table.tabla-resumen th, table.tabla-resumen td { text-align: left; }
 .lapchart-punto.eq-desconocido-a { fill: var(--eq-desconocido-a); }
 .lapchart-linea.eq-desconocido-b, .lapchart-abandono.eq-desconocido-b { stroke: var(--eq-desconocido-b); }
 .lapchart-punto.eq-desconocido-b { fill: var(--eq-desconocido-b); }
+.lapchart-linea.eq-williams-1994-a, .lapchart-abandono.eq-williams-1994-a { stroke: var(--eq-williams-1994-a); }
+.lapchart-punto.eq-williams-1994-a { fill: var(--eq-williams-1994-a); }
+.lapchart-linea.eq-williams-1994-b, .lapchart-abandono.eq-williams-1994-b { stroke: var(--eq-williams-1994-b); }
+.lapchart-punto.eq-williams-1994-b { fill: var(--eq-williams-1994-b); }
+.lapchart-linea.eq-mclaren-1994-a, .lapchart-abandono.eq-mclaren-1994-a { stroke: var(--eq-mclaren-1994-a); }
+.lapchart-punto.eq-mclaren-1994-a { fill: var(--eq-mclaren-1994-a); }
+.lapchart-linea.eq-mclaren-1994-b, .lapchart-abandono.eq-mclaren-1994-b { stroke: var(--eq-mclaren-1994-b); }
+.lapchart-punto.eq-mclaren-1994-b { fill: var(--eq-mclaren-1994-b); }
+.lapchart-linea.eq-benetton-1994-a, .lapchart-abandono.eq-benetton-1994-a { stroke: var(--eq-benetton-1994-a); }
+.lapchart-punto.eq-benetton-1994-a { fill: var(--eq-benetton-1994-a); }
+.lapchart-linea.eq-benetton-1994-b, .lapchart-abandono.eq-benetton-1994-b { stroke: var(--eq-benetton-1994-b); }
+.lapchart-punto.eq-benetton-1994-b { fill: var(--eq-benetton-1994-b); }
+.lapchart-linea.eq-tyrrell-1994-a, .lapchart-abandono.eq-tyrrell-1994-a { stroke: var(--eq-tyrrell-1994-a); }
+.lapchart-punto.eq-tyrrell-1994-a { fill: var(--eq-tyrrell-1994-a); }
+.lapchart-linea.eq-tyrrell-1994-b, .lapchart-abandono.eq-tyrrell-1994-b { stroke: var(--eq-tyrrell-1994-b); }
+.lapchart-punto.eq-tyrrell-1994-b { fill: var(--eq-tyrrell-1994-b); }
+.lapchart-linea.eq-footwork-1994-a, .lapchart-abandono.eq-footwork-1994-a { stroke: var(--eq-footwork-1994-a); }
+.lapchart-punto.eq-footwork-1994-a { fill: var(--eq-footwork-1994-a); }
+.lapchart-linea.eq-footwork-1994-b, .lapchart-abandono.eq-footwork-1994-b { stroke: var(--eq-footwork-1994-b); }
+.lapchart-punto.eq-footwork-1994-b { fill: var(--eq-footwork-1994-b); }
+.lapchart-linea.eq-lotus-1994-a, .lapchart-abandono.eq-lotus-1994-a { stroke: var(--eq-lotus-1994-a); }
+.lapchart-punto.eq-lotus-1994-a { fill: var(--eq-lotus-1994-a); }
+.lapchart-linea.eq-lotus-1994-b, .lapchart-abandono.eq-lotus-1994-b { stroke: var(--eq-lotus-1994-b); }
+.lapchart-punto.eq-lotus-1994-b { fill: var(--eq-lotus-1994-b); }
+.lapchart-linea.eq-larrousse-1994-a, .lapchart-abandono.eq-larrousse-1994-a { stroke: var(--eq-larrousse-1994-a); }
+.lapchart-punto.eq-larrousse-1994-a { fill: var(--eq-larrousse-1994-a); }
+.lapchart-linea.eq-larrousse-1994-b, .lapchart-abandono.eq-larrousse-1994-b { stroke: var(--eq-larrousse-1994-b); }
+.lapchart-punto.eq-larrousse-1994-b { fill: var(--eq-larrousse-1994-b); }
+.lapchart-linea.eq-simtek-1994-a, .lapchart-abandono.eq-simtek-1994-a { stroke: var(--eq-simtek-1994-a); }
+.lapchart-punto.eq-simtek-1994-a { fill: var(--eq-simtek-1994-a); }
+.lapchart-linea.eq-simtek-1994-b, .lapchart-abandono.eq-simtek-1994-b { stroke: var(--eq-simtek-1994-b); }
+.lapchart-punto.eq-simtek-1994-b { fill: var(--eq-simtek-1994-b); }
+.lapchart-linea.eq-jordan-1994-a, .lapchart-abandono.eq-jordan-1994-a { stroke: var(--eq-jordan-1994-a); }
+.lapchart-punto.eq-jordan-1994-a { fill: var(--eq-jordan-1994-a); }
+.lapchart-linea.eq-jordan-1994-b, .lapchart-abandono.eq-jordan-1994-b { stroke: var(--eq-jordan-1994-b); }
+.lapchart-punto.eq-jordan-1994-b { fill: var(--eq-jordan-1994-b); }
+.lapchart-linea.eq-jordan-1995-a, .lapchart-abandono.eq-jordan-1995-a { stroke: var(--eq-jordan-1995-a); }
+.lapchart-punto.eq-jordan-1995-a { fill: var(--eq-jordan-1995-a); }
+.lapchart-linea.eq-jordan-1995-b, .lapchart-abandono.eq-jordan-1995-b { stroke: var(--eq-jordan-1995-b); }
+.lapchart-punto.eq-jordan-1995-b { fill: var(--eq-jordan-1995-b); }
+.lapchart-linea.eq-ligier-1994-a, .lapchart-abandono.eq-ligier-1994-a { stroke: var(--eq-ligier-1994-a); }
+.lapchart-punto.eq-ligier-1994-a { fill: var(--eq-ligier-1994-a); }
+.lapchart-linea.eq-ligier-1994-b, .lapchart-abandono.eq-ligier-1994-b { stroke: var(--eq-ligier-1994-b); }
+.lapchart-punto.eq-ligier-1994-b { fill: var(--eq-ligier-1994-b); }
+.lapchart-linea.eq-ligier-1995-a, .lapchart-abandono.eq-ligier-1995-a { stroke: var(--eq-ligier-1995-a); }
+.lapchart-punto.eq-ligier-1995-a { fill: var(--eq-ligier-1995-a); }
+.lapchart-linea.eq-ligier-1995-b, .lapchart-abandono.eq-ligier-1995-b { stroke: var(--eq-ligier-1995-b); }
+.lapchart-punto.eq-ligier-1995-b { fill: var(--eq-ligier-1995-b); }
+.lapchart-linea.eq-minardi-1994-a, .lapchart-abandono.eq-minardi-1994-a { stroke: var(--eq-minardi-1994-a); }
+.lapchart-punto.eq-minardi-1994-a { fill: var(--eq-minardi-1994-a); }
+.lapchart-linea.eq-minardi-1994-b, .lapchart-abandono.eq-minardi-1994-b { stroke: var(--eq-minardi-1994-b); }
+.lapchart-punto.eq-minardi-1994-b { fill: var(--eq-minardi-1994-b); }
+.lapchart-linea.eq-minardi-1995-a, .lapchart-abandono.eq-minardi-1995-a { stroke: var(--eq-minardi-1995-a); }
+.lapchart-punto.eq-minardi-1995-a { fill: var(--eq-minardi-1995-a); }
+.lapchart-linea.eq-minardi-1995-b, .lapchart-abandono.eq-minardi-1995-b { stroke: var(--eq-minardi-1995-b); }
+.lapchart-punto.eq-minardi-1995-b { fill: var(--eq-minardi-1995-b); }
+.lapchart-linea.eq-sauber-1994-a, .lapchart-abandono.eq-sauber-1994-a { stroke: var(--eq-sauber-1994-a); }
+.lapchart-punto.eq-sauber-1994-a { fill: var(--eq-sauber-1994-a); }
+.lapchart-linea.eq-sauber-1994-b, .lapchart-abandono.eq-sauber-1994-b { stroke: var(--eq-sauber-1994-b); }
+.lapchart-punto.eq-sauber-1994-b { fill: var(--eq-sauber-1994-b); }
+.lapchart-linea.eq-sauber-1995-a, .lapchart-abandono.eq-sauber-1995-a { stroke: var(--eq-sauber-1995-a); }
+.lapchart-punto.eq-sauber-1995-a { fill: var(--eq-sauber-1995-a); }
+.lapchart-linea.eq-sauber-1995-b, .lapchart-abandono.eq-sauber-1995-b { stroke: var(--eq-sauber-1995-b); }
+.lapchart-punto.eq-sauber-1995-b { fill: var(--eq-sauber-1995-b); }
+.lapchart-linea.eq-pacific-1994-a, .lapchart-abandono.eq-pacific-1994-a { stroke: var(--eq-pacific-1994-a); }
+.lapchart-punto.eq-pacific-1994-a { fill: var(--eq-pacific-1994-a); }
+.lapchart-linea.eq-pacific-1994-b, .lapchart-abandono.eq-pacific-1994-b { stroke: var(--eq-pacific-1994-b); }
+.lapchart-punto.eq-pacific-1994-b { fill: var(--eq-pacific-1994-b); }
+.lapchart-linea.eq-pacific-1995-a, .lapchart-abandono.eq-pacific-1995-a { stroke: var(--eq-pacific-1995-a); }
+.lapchart-punto.eq-pacific-1995-a { fill: var(--eq-pacific-1995-a); }
+.lapchart-linea.eq-pacific-1995-b, .lapchart-abandono.eq-pacific-1995-b { stroke: var(--eq-pacific-1995-b); }
+.lapchart-punto.eq-pacific-1995-b { fill: var(--eq-pacific-1995-b); }
+.lapchart-linea.eq-forti-1995-a, .lapchart-abandono.eq-forti-1995-a { stroke: var(--eq-forti-1995-a); }
+.lapchart-punto.eq-forti-1995-a { fill: var(--eq-forti-1995-a); }
+.lapchart-linea.eq-forti-1995-b, .lapchart-abandono.eq-forti-1995-b { stroke: var(--eq-forti-1995-b); }
+.lapchart-punto.eq-forti-1995-b { fill: var(--eq-forti-1995-b); }
+.lapchart-linea.eq-mclaren-2000-a, .lapchart-abandono.eq-mclaren-2000-a { stroke: var(--eq-mclaren-2000-a); }
+.lapchart-punto.eq-mclaren-2000-a { fill: var(--eq-mclaren-2000-a); }
+.lapchart-linea.eq-mclaren-2000-b, .lapchart-abandono.eq-mclaren-2000-b { stroke: var(--eq-mclaren-2000-b); }
+.lapchart-punto.eq-mclaren-2000-b { fill: var(--eq-mclaren-2000-b); }
+.lapchart-linea.eq-williams-2000-a, .lapchart-abandono.eq-williams-2000-a { stroke: var(--eq-williams-2000-a); }
+.lapchart-punto.eq-williams-2000-a { fill: var(--eq-williams-2000-a); }
+.lapchart-linea.eq-williams-2000-b, .lapchart-abandono.eq-williams-2000-b { stroke: var(--eq-williams-2000-b); }
+.lapchart-punto.eq-williams-2000-b { fill: var(--eq-williams-2000-b); }
+.lapchart-linea.eq-bar-2000-a, .lapchart-abandono.eq-bar-2000-a { stroke: var(--eq-bar-2000-a); }
+.lapchart-punto.eq-bar-2000-a { fill: var(--eq-bar-2000-a); }
+.lapchart-linea.eq-bar-2000-b, .lapchart-abandono.eq-bar-2000-b { stroke: var(--eq-bar-2000-b); }
+.lapchart-punto.eq-bar-2000-b { fill: var(--eq-bar-2000-b); }
+.lapchart-linea.eq-jaguar-2000-a, .lapchart-abandono.eq-jaguar-2000-a { stroke: var(--eq-jaguar-2000-a); }
+.lapchart-punto.eq-jaguar-2000-a { fill: var(--eq-jaguar-2000-a); }
+.lapchart-linea.eq-jaguar-2000-b, .lapchart-abandono.eq-jaguar-2000-b { stroke: var(--eq-jaguar-2000-b); }
+.lapchart-punto.eq-jaguar-2000-b { fill: var(--eq-jaguar-2000-b); }
+.lapchart-linea.eq-jordan-2000-a, .lapchart-abandono.eq-jordan-2000-a { stroke: var(--eq-jordan-2000-a); }
+.lapchart-punto.eq-jordan-2000-a { fill: var(--eq-jordan-2000-a); }
+.lapchart-linea.eq-jordan-2000-b, .lapchart-abandono.eq-jordan-2000-b { stroke: var(--eq-jordan-2000-b); }
+.lapchart-punto.eq-jordan-2000-b { fill: var(--eq-jordan-2000-b); }
+.lapchart-linea.eq-benetton-2000-a, .lapchart-abandono.eq-benetton-2000-a { stroke: var(--eq-benetton-2000-a); }
+.lapchart-punto.eq-benetton-2000-a { fill: var(--eq-benetton-2000-a); }
+.lapchart-linea.eq-benetton-2000-b, .lapchart-abandono.eq-benetton-2000-b { stroke: var(--eq-benetton-2000-b); }
+.lapchart-punto.eq-benetton-2000-b { fill: var(--eq-benetton-2000-b); }
+.lapchart-linea.eq-prost-2000-a, .lapchart-abandono.eq-prost-2000-a { stroke: var(--eq-prost-2000-a); }
+.lapchart-punto.eq-prost-2000-a { fill: var(--eq-prost-2000-a); }
+.lapchart-linea.eq-prost-2000-b, .lapchart-abandono.eq-prost-2000-b { stroke: var(--eq-prost-2000-b); }
+.lapchart-punto.eq-prost-2000-b { fill: var(--eq-prost-2000-b); }
+.lapchart-linea.eq-sauber-1998-a, .lapchart-abandono.eq-sauber-1998-a { stroke: var(--eq-sauber-1998-a); }
+.lapchart-punto.eq-sauber-1998-a { fill: var(--eq-sauber-1998-a); }
+.lapchart-linea.eq-sauber-1998-b, .lapchart-abandono.eq-sauber-1998-b { stroke: var(--eq-sauber-1998-b); }
+.lapchart-punto.eq-sauber-1998-b { fill: var(--eq-sauber-1998-b); }
+.lapchart-linea.eq-arrows-2000-a, .lapchart-abandono.eq-arrows-2000-a { stroke: var(--eq-arrows-2000-a); }
+.lapchart-punto.eq-arrows-2000-a { fill: var(--eq-arrows-2000-a); }
+.lapchart-linea.eq-arrows-2000-b, .lapchart-abandono.eq-arrows-2000-b { stroke: var(--eq-arrows-2000-b); }
+.lapchart-punto.eq-arrows-2000-b { fill: var(--eq-arrows-2000-b); }
+.lapchart-linea.eq-minardi-2000-a, .lapchart-abandono.eq-minardi-2000-a { stroke: var(--eq-minardi-2000-a); }
+.lapchart-punto.eq-minardi-2000-a { fill: var(--eq-minardi-2000-a); }
+.lapchart-linea.eq-minardi-2000-b, .lapchart-abandono.eq-minardi-2000-b { stroke: var(--eq-minardi-2000-b); }
+.lapchart-punto.eq-minardi-2000-b { fill: var(--eq-minardi-2000-b); }
+.lapchart-linea.eq-minardi-2004-a, .lapchart-abandono.eq-minardi-2004-a { stroke: var(--eq-minardi-2004-a); }
+.lapchart-punto.eq-minardi-2004-a { fill: var(--eq-minardi-2004-a); }
+.lapchart-linea.eq-minardi-2004-b, .lapchart-abandono.eq-minardi-2004-b { stroke: var(--eq-minardi-2004-b); }
+.lapchart-punto.eq-minardi-2004-b { fill: var(--eq-minardi-2004-b); }
+.lapchart-linea.eq-sauber-2004-a, .lapchart-abandono.eq-sauber-2004-a { stroke: var(--eq-sauber-2004-a); }
+.lapchart-punto.eq-sauber-2004-a { fill: var(--eq-sauber-2004-a); }
+.lapchart-linea.eq-sauber-2004-b, .lapchart-abandono.eq-sauber-2004-b { stroke: var(--eq-sauber-2004-b); }
+.lapchart-punto.eq-sauber-2004-b { fill: var(--eq-sauber-2004-b); }
+.lapchart-linea.eq-renault-2004-a, .lapchart-abandono.eq-renault-2004-a { stroke: var(--eq-renault-2004-a); }
+.lapchart-punto.eq-renault-2004-a { fill: var(--eq-renault-2004-a); }
+.lapchart-linea.eq-renault-2004-b, .lapchart-abandono.eq-renault-2004-b { stroke: var(--eq-renault-2004-b); }
+.lapchart-punto.eq-renault-2004-b { fill: var(--eq-renault-2004-b); }
+.lapchart-linea.eq-toyota-2004-a, .lapchart-abandono.eq-toyota-2004-a { stroke: var(--eq-toyota-2004-a); }
+.lapchart-punto.eq-toyota-2004-a { fill: var(--eq-toyota-2004-a); }
+.lapchart-linea.eq-toyota-2004-b, .lapchart-abandono.eq-toyota-2004-b { stroke: var(--eq-toyota-2004-b); }
+.lapchart-punto.eq-toyota-2004-b { fill: var(--eq-toyota-2004-b); }
+.lapchart-linea.eq-arrows-1997-a, .lapchart-abandono.eq-arrows-1997-a { stroke: var(--eq-arrows-1997-a); }
+.lapchart-punto.eq-arrows-1997-a { fill: var(--eq-arrows-1997-a); }
+.lapchart-linea.eq-arrows-1997-b, .lapchart-abandono.eq-arrows-1997-b { stroke: var(--eq-arrows-1997-b); }
+.lapchart-punto.eq-arrows-1997-b { fill: var(--eq-arrows-1997-b); }
+.lapchart-linea.eq-williams-1997-a, .lapchart-abandono.eq-williams-1997-a { stroke: var(--eq-williams-1997-a); }
+.lapchart-punto.eq-williams-1997-a { fill: var(--eq-williams-1997-a); }
+.lapchart-linea.eq-williams-1997-b, .lapchart-abandono.eq-williams-1997-b { stroke: var(--eq-williams-1997-b); }
+.lapchart-punto.eq-williams-1997-b { fill: var(--eq-williams-1997-b); }
+.lapchart-linea.eq-benetton-1997-a, .lapchart-abandono.eq-benetton-1997-a { stroke: var(--eq-benetton-1997-a); }
+.lapchart-punto.eq-benetton-1997-a { fill: var(--eq-benetton-1997-a); }
+.lapchart-linea.eq-benetton-1997-b, .lapchart-abandono.eq-benetton-1997-b { stroke: var(--eq-benetton-1997-b); }
+.lapchart-punto.eq-benetton-1997-b { fill: var(--eq-benetton-1997-b); }
+.lapchart-linea.eq-mclaren-1997-a, .lapchart-abandono.eq-mclaren-1997-a { stroke: var(--eq-mclaren-1997-a); }
+.lapchart-punto.eq-mclaren-1997-a { fill: var(--eq-mclaren-1997-a); }
+.lapchart-linea.eq-mclaren-1997-b, .lapchart-abandono.eq-mclaren-1997-b { stroke: var(--eq-mclaren-1997-b); }
+.lapchart-punto.eq-mclaren-1997-b { fill: var(--eq-mclaren-1997-b); }
+.lapchart-linea.eq-jordan-1997-a, .lapchart-abandono.eq-jordan-1997-a { stroke: var(--eq-jordan-1997-a); }
+.lapchart-punto.eq-jordan-1997-a { fill: var(--eq-jordan-1997-a); }
+.lapchart-linea.eq-jordan-1997-b, .lapchart-abandono.eq-jordan-1997-b { stroke: var(--eq-jordan-1997-b); }
+.lapchart-punto.eq-jordan-1997-b { fill: var(--eq-jordan-1997-b); }
+.lapchart-linea.eq-prost-1997-a, .lapchart-abandono.eq-prost-1997-a { stroke: var(--eq-prost-1997-a); }
+.lapchart-punto.eq-prost-1997-a { fill: var(--eq-prost-1997-a); }
+.lapchart-linea.eq-prost-1997-b, .lapchart-abandono.eq-prost-1997-b { stroke: var(--eq-prost-1997-b); }
+.lapchart-punto.eq-prost-1997-b { fill: var(--eq-prost-1997-b); }
+.lapchart-linea.eq-sauber-1997-a, .lapchart-abandono.eq-sauber-1997-a { stroke: var(--eq-sauber-1997-a); }
+.lapchart-punto.eq-sauber-1997-a { fill: var(--eq-sauber-1997-a); }
+.lapchart-linea.eq-sauber-1997-b, .lapchart-abandono.eq-sauber-1997-b { stroke: var(--eq-sauber-1997-b); }
+.lapchart-punto.eq-sauber-1997-b { fill: var(--eq-sauber-1997-b); }
+.lapchart-linea.eq-tyrrell-1997-a, .lapchart-abandono.eq-tyrrell-1997-a { stroke: var(--eq-tyrrell-1997-a); }
+.lapchart-punto.eq-tyrrell-1997-a { fill: var(--eq-tyrrell-1997-a); }
+.lapchart-linea.eq-tyrrell-1997-b, .lapchart-abandono.eq-tyrrell-1997-b { stroke: var(--eq-tyrrell-1997-b); }
+.lapchart-punto.eq-tyrrell-1997-b { fill: var(--eq-tyrrell-1997-b); }
+.lapchart-linea.eq-minardi-1997-a, .lapchart-abandono.eq-minardi-1997-a { stroke: var(--eq-minardi-1997-a); }
+.lapchart-punto.eq-minardi-1997-a { fill: var(--eq-minardi-1997-a); }
+.lapchart-linea.eq-minardi-1997-b, .lapchart-abandono.eq-minardi-1997-b { stroke: var(--eq-minardi-1997-b); }
+.lapchart-punto.eq-minardi-1997-b { fill: var(--eq-minardi-1997-b); }
+.lapchart-linea.eq-stewart-1997-a, .lapchart-abandono.eq-stewart-1997-a { stroke: var(--eq-stewart-1997-a); }
+.lapchart-punto.eq-stewart-1997-a { fill: var(--eq-stewart-1997-a); }
+.lapchart-linea.eq-stewart-1997-b, .lapchart-abandono.eq-stewart-1997-b { stroke: var(--eq-stewart-1997-b); }
+.lapchart-punto.eq-stewart-1997-b { fill: var(--eq-stewart-1997-b); }
+.lapchart-linea.eq-benetton-1996-a, .lapchart-abandono.eq-benetton-1996-a { stroke: var(--eq-benetton-1996-a); }
+.lapchart-punto.eq-benetton-1996-a { fill: var(--eq-benetton-1996-a); }
+.lapchart-linea.eq-benetton-1996-b, .lapchart-abandono.eq-benetton-1996-b { stroke: var(--eq-benetton-1996-b); }
+.lapchart-punto.eq-benetton-1996-b { fill: var(--eq-benetton-1996-b); }
+.lapchart-linea.eq-williams-1996-a, .lapchart-abandono.eq-williams-1996-a { stroke: var(--eq-williams-1996-a); }
+.lapchart-punto.eq-williams-1996-a { fill: var(--eq-williams-1996-a); }
+.lapchart-linea.eq-williams-1996-b, .lapchart-abandono.eq-williams-1996-b { stroke: var(--eq-williams-1996-b); }
+.lapchart-punto.eq-williams-1996-b { fill: var(--eq-williams-1996-b); }
+.lapchart-linea.eq-mclaren-1996-a, .lapchart-abandono.eq-mclaren-1996-a { stroke: var(--eq-mclaren-1996-a); }
+.lapchart-punto.eq-mclaren-1996-a { fill: var(--eq-mclaren-1996-a); }
+.lapchart-linea.eq-mclaren-1996-b, .lapchart-abandono.eq-mclaren-1996-b { stroke: var(--eq-mclaren-1996-b); }
+.lapchart-punto.eq-mclaren-1996-b { fill: var(--eq-mclaren-1996-b); }
+.lapchart-linea.eq-ligier-1996-a, .lapchart-abandono.eq-ligier-1996-a { stroke: var(--eq-ligier-1996-a); }
+.lapchart-punto.eq-ligier-1996-a { fill: var(--eq-ligier-1996-a); }
+.lapchart-linea.eq-ligier-1996-b, .lapchart-abandono.eq-ligier-1996-b { stroke: var(--eq-ligier-1996-b); }
+.lapchart-punto.eq-ligier-1996-b { fill: var(--eq-ligier-1996-b); }
+.lapchart-linea.eq-jordan-1996-a, .lapchart-abandono.eq-jordan-1996-a { stroke: var(--eq-jordan-1996-a); }
+.lapchart-punto.eq-jordan-1996-a { fill: var(--eq-jordan-1996-a); }
+.lapchart-linea.eq-jordan-1996-b, .lapchart-abandono.eq-jordan-1996-b { stroke: var(--eq-jordan-1996-b); }
+.lapchart-punto.eq-jordan-1996-b { fill: var(--eq-jordan-1996-b); }
+.lapchart-linea.eq-sauber-1996-a, .lapchart-abandono.eq-sauber-1996-a { stroke: var(--eq-sauber-1996-a); }
+.lapchart-punto.eq-sauber-1996-a { fill: var(--eq-sauber-1996-a); }
+.lapchart-linea.eq-sauber-1996-b, .lapchart-abandono.eq-sauber-1996-b { stroke: var(--eq-sauber-1996-b); }
+.lapchart-punto.eq-sauber-1996-b { fill: var(--eq-sauber-1996-b); }
+.lapchart-linea.eq-footwork-1996-a, .lapchart-abandono.eq-footwork-1996-a { stroke: var(--eq-footwork-1996-a); }
+.lapchart-punto.eq-footwork-1996-a { fill: var(--eq-footwork-1996-a); }
+.lapchart-linea.eq-footwork-1996-b, .lapchart-abandono.eq-footwork-1996-b { stroke: var(--eq-footwork-1996-b); }
+.lapchart-punto.eq-footwork-1996-b { fill: var(--eq-footwork-1996-b); }
+.lapchart-linea.eq-tyrrell-1996-a, .lapchart-abandono.eq-tyrrell-1996-a { stroke: var(--eq-tyrrell-1996-a); }
+.lapchart-punto.eq-tyrrell-1996-a { fill: var(--eq-tyrrell-1996-a); }
+.lapchart-linea.eq-tyrrell-1996-b, .lapchart-abandono.eq-tyrrell-1996-b { stroke: var(--eq-tyrrell-1996-b); }
+.lapchart-punto.eq-tyrrell-1996-b { fill: var(--eq-tyrrell-1996-b); }
+.lapchart-linea.eq-forti-1996-a, .lapchart-abandono.eq-forti-1996-a { stroke: var(--eq-forti-1996-a); }
+.lapchart-punto.eq-forti-1996-a { fill: var(--eq-forti-1996-a); }
+.lapchart-linea.eq-forti-1996-b, .lapchart-abandono.eq-forti-1996-b { stroke: var(--eq-forti-1996-b); }
+.lapchart-punto.eq-forti-1996-b { fill: var(--eq-forti-1996-b); }
+.lapchart-linea.eq-minardi-1996-a, .lapchart-abandono.eq-minardi-1996-a { stroke: var(--eq-minardi-1996-a); }
+.lapchart-punto.eq-minardi-1996-a { fill: var(--eq-minardi-1996-a); }
+.lapchart-linea.eq-minardi-1996-b, .lapchart-abandono.eq-minardi-1996-b { stroke: var(--eq-minardi-1996-b); }
+.lapchart-punto.eq-minardi-1996-b { fill: var(--eq-minardi-1996-b); }
+.lapchart-linea.eq-williams-1998-a, .lapchart-abandono.eq-williams-1998-a { stroke: var(--eq-williams-1998-a); }
+.lapchart-punto.eq-williams-1998-a { fill: var(--eq-williams-1998-a); }
+.lapchart-linea.eq-williams-1998-b, .lapchart-abandono.eq-williams-1998-b { stroke: var(--eq-williams-1998-b); }
+.lapchart-punto.eq-williams-1998-b { fill: var(--eq-williams-1998-b); }
+.lapchart-linea.eq-benetton-1998-a, .lapchart-abandono.eq-benetton-1998-a { stroke: var(--eq-benetton-1998-a); }
+.lapchart-punto.eq-benetton-1998-a { fill: var(--eq-benetton-1998-a); }
+.lapchart-linea.eq-benetton-1998-b, .lapchart-abandono.eq-benetton-1998-b { stroke: var(--eq-benetton-1998-b); }
+.lapchart-punto.eq-benetton-1998-b { fill: var(--eq-benetton-1998-b); }
+.lapchart-linea.eq-mclaren-1998-a, .lapchart-abandono.eq-mclaren-1998-a { stroke: var(--eq-mclaren-1998-a); }
+.lapchart-punto.eq-mclaren-1998-a { fill: var(--eq-mclaren-1998-a); }
+.lapchart-linea.eq-mclaren-1998-b, .lapchart-abandono.eq-mclaren-1998-b { stroke: var(--eq-mclaren-1998-b); }
+.lapchart-punto.eq-mclaren-1998-b { fill: var(--eq-mclaren-1998-b); }
+.lapchart-linea.eq-jordan-1998-a, .lapchart-abandono.eq-jordan-1998-a { stroke: var(--eq-jordan-1998-a); }
+.lapchart-punto.eq-jordan-1998-a { fill: var(--eq-jordan-1998-a); }
+.lapchart-linea.eq-jordan-1998-b, .lapchart-abandono.eq-jordan-1998-b { stroke: var(--eq-jordan-1998-b); }
+.lapchart-punto.eq-jordan-1998-b { fill: var(--eq-jordan-1998-b); }
+.lapchart-linea.eq-prost-1998-a, .lapchart-abandono.eq-prost-1998-a { stroke: var(--eq-prost-1998-a); }
+.lapchart-punto.eq-prost-1998-a { fill: var(--eq-prost-1998-a); }
+.lapchart-linea.eq-prost-1998-b, .lapchart-abandono.eq-prost-1998-b { stroke: var(--eq-prost-1998-b); }
+.lapchart-punto.eq-prost-1998-b { fill: var(--eq-prost-1998-b); }
+.lapchart-linea.eq-arrows-1998-a, .lapchart-abandono.eq-arrows-1998-a { stroke: var(--eq-arrows-1998-a); }
+.lapchart-punto.eq-arrows-1998-a { fill: var(--eq-arrows-1998-a); }
+.lapchart-linea.eq-arrows-1998-b, .lapchart-abandono.eq-arrows-1998-b { stroke: var(--eq-arrows-1998-b); }
+.lapchart-punto.eq-arrows-1998-b { fill: var(--eq-arrows-1998-b); }
+.lapchart-linea.eq-arrows-1999-a, .lapchart-abandono.eq-arrows-1999-a { stroke: var(--eq-arrows-1999-a); }
+.lapchart-punto.eq-arrows-1999-a { fill: var(--eq-arrows-1999-a); }
+.lapchart-linea.eq-arrows-1999-b, .lapchart-abandono.eq-arrows-1999-b { stroke: var(--eq-arrows-1999-b); }
+.lapchart-punto.eq-arrows-1999-b { fill: var(--eq-arrows-1999-b); }
+.lapchart-linea.eq-stewart-1998-a, .lapchart-abandono.eq-stewart-1998-a { stroke: var(--eq-stewart-1998-a); }
+.lapchart-punto.eq-stewart-1998-a { fill: var(--eq-stewart-1998-a); }
+.lapchart-linea.eq-stewart-1998-b, .lapchart-abandono.eq-stewart-1998-b { stroke: var(--eq-stewart-1998-b); }
+.lapchart-punto.eq-stewart-1998-b { fill: var(--eq-stewart-1998-b); }
+.lapchart-linea.eq-tyrrell-1998-a, .lapchart-abandono.eq-tyrrell-1998-a { stroke: var(--eq-tyrrell-1998-a); }
+.lapchart-punto.eq-tyrrell-1998-a { fill: var(--eq-tyrrell-1998-a); }
+.lapchart-linea.eq-tyrrell-1998-b, .lapchart-abandono.eq-tyrrell-1998-b { stroke: var(--eq-tyrrell-1998-b); }
+.lapchart-punto.eq-tyrrell-1998-b { fill: var(--eq-tyrrell-1998-b); }
+.lapchart-linea.eq-minardi-1998-a, .lapchart-abandono.eq-minardi-1998-a { stroke: var(--eq-minardi-1998-a); }
+.lapchart-punto.eq-minardi-1998-a { fill: var(--eq-minardi-1998-a); }
+.lapchart-linea.eq-minardi-1998-b, .lapchart-abandono.eq-minardi-1998-b { stroke: var(--eq-minardi-1998-b); }
+.lapchart-punto.eq-minardi-1998-b { fill: var(--eq-minardi-1998-b); }
+.lapchart-linea.eq-bar-1999-a, .lapchart-abandono.eq-bar-1999-a { stroke: var(--eq-bar-1999-a); }
+.lapchart-punto.eq-bar-1999-a { fill: var(--eq-bar-1999-a); }
+.lapchart-linea.eq-bar-1999-b, .lapchart-abandono.eq-bar-1999-b { stroke: var(--eq-bar-1999-b); }
+.lapchart-punto.eq-bar-1999-b { fill: var(--eq-bar-1999-b); }
+.lapchart-linea.eq-benetton-2001-a, .lapchart-abandono.eq-benetton-2001-a { stroke: var(--eq-benetton-2001-a); }
+.lapchart-punto.eq-benetton-2001-a { fill: var(--eq-benetton-2001-a); }
+.lapchart-linea.eq-benetton-2001-b, .lapchart-abandono.eq-benetton-2001-b { stroke: var(--eq-benetton-2001-b); }
+.lapchart-punto.eq-benetton-2001-b { fill: var(--eq-benetton-2001-b); }
+.lapchart-linea.eq-prost-2001-a, .lapchart-abandono.eq-prost-2001-a { stroke: var(--eq-prost-2001-a); }
+.lapchart-punto.eq-prost-2001-a { fill: var(--eq-prost-2001-a); }
+.lapchart-linea.eq-prost-2001-b, .lapchart-abandono.eq-prost-2001-b { stroke: var(--eq-prost-2001-b); }
+.lapchart-punto.eq-prost-2001-b { fill: var(--eq-prost-2001-b); }
+.lapchart-linea.eq-sauber-2001-a, .lapchart-abandono.eq-sauber-2001-a { stroke: var(--eq-sauber-2001-a); }
+.lapchart-punto.eq-sauber-2001-a { fill: var(--eq-sauber-2001-a); }
+.lapchart-linea.eq-sauber-2001-b, .lapchart-abandono.eq-sauber-2001-b { stroke: var(--eq-sauber-2001-b); }
+.lapchart-punto.eq-sauber-2001-b { fill: var(--eq-sauber-2001-b); }
+.lapchart-linea.eq-minardi-2001-a, .lapchart-abandono.eq-minardi-2001-a { stroke: var(--eq-minardi-2001-a); }
+.lapchart-punto.eq-minardi-2001-a { fill: var(--eq-minardi-2001-a); }
+.lapchart-linea.eq-minardi-2001-b, .lapchart-abandono.eq-minardi-2001-b { stroke: var(--eq-minardi-2001-b); }
+.lapchart-punto.eq-minardi-2001-b { fill: var(--eq-minardi-2001-b); }
+.lapchart-linea.eq-renault-2002-a, .lapchart-abandono.eq-renault-2002-a { stroke: var(--eq-renault-2002-a); }
+.lapchart-punto.eq-renault-2002-a { fill: var(--eq-renault-2002-a); }
+.lapchart-linea.eq-renault-2002-b, .lapchart-abandono.eq-renault-2002-b { stroke: var(--eq-renault-2002-b); }
+.lapchart-punto.eq-renault-2002-b { fill: var(--eq-renault-2002-b); }
+.lapchart-linea.eq-toyota-2002-a, .lapchart-abandono.eq-toyota-2002-a { stroke: var(--eq-toyota-2002-a); }
+.lapchart-punto.eq-toyota-2002-a { fill: var(--eq-toyota-2002-a); }
+.lapchart-linea.eq-toyota-2002-b, .lapchart-abandono.eq-toyota-2002-b { stroke: var(--eq-toyota-2002-b); }
+.lapchart-punto.eq-toyota-2002-b { fill: var(--eq-toyota-2002-b); }
+.lapchart-linea.eq-arrows-2001-a, .lapchart-abandono.eq-arrows-2001-a { stroke: var(--eq-arrows-2001-a); }
+.lapchart-punto.eq-arrows-2001-a { fill: var(--eq-arrows-2001-a); }
+.lapchart-linea.eq-arrows-2001-b, .lapchart-abandono.eq-arrows-2001-b { stroke: var(--eq-arrows-2001-b); }
+.lapchart-punto.eq-arrows-2001-b { fill: var(--eq-arrows-2001-b); }
 .tabla-records th, .tabla-records td { text-align: left; }
 .tabla-records td.tiempo-record { font-weight: 700; }
 .tabla-records .nota-trazado { color: var(--text-muted); font-size: 12px; }
 header.sitio .migas .separador-migas { margin: 0 2px; }
+.enlace-clasicas { margin: 12px 0; font-size: 13px; }
 .selector-modo-gap { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0 10px; font-size: 13px; }
 .etiqueta-modo-gap { color: var(--text-muted); cursor: pointer; user-select: none; }
 html:not([data-gap-modo="total"]) .etiqueta-modo-gap[data-modo-opcion="diferencia"],
