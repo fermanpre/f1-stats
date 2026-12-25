@@ -1070,11 +1070,11 @@ footer.sitio a { color: var(--text-muted); }
   --eq-bruce-mclaren-motor-racing-1971-a: #ED6500;
   --eq-bruce-mclaren-motor-racing-1971-b: #F5AA73;
   --eq-mclaren-1983-a: #AE1C28;
-  --eq-mclaren-1983-b: #D28289;
+  --eq-mclaren-1983-b: #8C8780;
   --eq-williams-1994-a: #005090;
   --eq-williams-1994-b: #739FC2;
   --eq-mclaren-1994-a: #AE1C28;
-  --eq-mclaren-1994-b: #D28289;
+  --eq-mclaren-1994-b: #8C8780;
   --eq-benetton-1994-a: #1FA5B8;
   --eq-benetton-1994-b: #84CED8;
   --eq-tyrrell-1994-a: #71B5E7;
@@ -1162,7 +1162,7 @@ footer.sitio a { color: var(--text-muted); }
   --eq-williams-1996-a: #154C92;
   --eq-williams-1996-b: #7E9DC3;
   --eq-mclaren-1996-a: #AE1C28;
-  --eq-mclaren-1996-b: #D28289;
+  --eq-mclaren-1996-b: #8C8780;
   --eq-ligier-1996-a: #3E51D0;
   --eq-ligier-1996-b: #959FE5;
   --eq-jordan-1996-a: #DDB000;
@@ -1214,6 +1214,8 @@ footer.sitio a { color: var(--text-muted); }
   --eq-arrows-2001-a: #F27A1A;
   --eq-arrows-2001-b: #F8B681;
 }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --eq-mclaren-1983-b: #EDE8E0; --eq-mclaren-1994-b: #EDE8E0; --eq-mclaren-1996-b: #EDE8E0; } }
+:root[data-theme="dark"] { --eq-mclaren-1983-b: #EDE8E0; --eq-mclaren-1994-b: #EDE8E0; --eq-mclaren-1996-b: #EDE8E0; }
 .muestra-leyenda { display: inline-block; width: 11px; height: 11px; border-radius: 2px; vertical-align: -1px; margin-right: 5px; box-shadow: 0 0 0 1px rgba(128,128,128,0.55); }
 .muestra-safety-car { background-color: var(--page-plane); background-image: linear-gradient(var(--safety-car-bg), var(--safety-car-bg)); }
 .muestra-vsc { background-color: var(--page-plane); background-image: linear-gradient(var(--vsc-bg), var(--vsc-bg)); }
