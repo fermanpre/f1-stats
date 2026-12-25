@@ -447,6 +447,18 @@ p.subtitulo.sugerencia { font-style: italic; margin-top: -8px; }
 .grafico-linea.eq-desconocido-b { stroke: var(--eq-desconocido-b); }
 .grafico-punto.eq-desconocido-b, .grafico-punto-recortado.eq-desconocido-b { fill: var(--eq-desconocido-b); }
 .chip-comparativa.eq-desconocido-b .chip-swatch { background: var(--eq-desconocido-b); }
+.grafico-linea.eq-bruce-mclaren-motor-racing-1971-a { stroke: var(--eq-bruce-mclaren-motor-racing-1971-a); }
+.grafico-punto.eq-bruce-mclaren-motor-racing-1971-a, .grafico-punto-recortado.eq-bruce-mclaren-motor-racing-1971-a { fill: var(--eq-bruce-mclaren-motor-racing-1971-a); }
+.chip-comparativa.eq-bruce-mclaren-motor-racing-1971-a .chip-swatch { background: var(--eq-bruce-mclaren-motor-racing-1971-a); }
+.grafico-linea.eq-bruce-mclaren-motor-racing-1971-b { stroke: var(--eq-bruce-mclaren-motor-racing-1971-b); }
+.grafico-punto.eq-bruce-mclaren-motor-racing-1971-b, .grafico-punto-recortado.eq-bruce-mclaren-motor-racing-1971-b { fill: var(--eq-bruce-mclaren-motor-racing-1971-b); }
+.chip-comparativa.eq-bruce-mclaren-motor-racing-1971-b .chip-swatch { background: var(--eq-bruce-mclaren-motor-racing-1971-b); }
+.grafico-linea.eq-mclaren-1983-a { stroke: var(--eq-mclaren-1983-a); }
+.grafico-punto.eq-mclaren-1983-a, .grafico-punto-recortado.eq-mclaren-1983-a { fill: var(--eq-mclaren-1983-a); }
+.chip-comparativa.eq-mclaren-1983-a .chip-swatch { background: var(--eq-mclaren-1983-a); }
+.grafico-linea.eq-mclaren-1983-b { stroke: var(--eq-mclaren-1983-b); }
+.grafico-punto.eq-mclaren-1983-b, .grafico-punto-recortado.eq-mclaren-1983-b { fill: var(--eq-mclaren-1983-b); }
+.chip-comparativa.eq-mclaren-1983-b .chip-swatch { background: var(--eq-mclaren-1983-b); }
 .grafico-linea.eq-williams-1994-a { stroke: var(--eq-williams-1994-a); }
 .grafico-punto.eq-williams-1994-a, .grafico-punto-recortado.eq-williams-1994-a { fill: var(--eq-williams-1994-a); }
 .chip-comparativa.eq-williams-1994-a .chip-swatch { background: var(--eq-williams-1994-a); }
@@ -1055,6 +1067,10 @@ footer.sitio a { color: var(--text-muted); }
   --eq-marussia-b: #AE93A5;
   --eq-desconocido-a: #6B6B6B;
   --eq-desconocido-b: #AEAEAE;
+  --eq-bruce-mclaren-motor-racing-1971-a: #ED6500;
+  --eq-bruce-mclaren-motor-racing-1971-b: #F5AA73;
+  --eq-mclaren-1983-a: #AE1C28;
+  --eq-mclaren-1983-b: #D28289;
   --eq-williams-1994-a: #005090;
   --eq-williams-1994-b: #739FC2;
   --eq-mclaren-1994-a: #AE1C28;
@@ -1359,6 +1375,14 @@ table.tabla-resumen th, table.tabla-resumen td { text-align: left; }
 .lapchart-punto.eq-desconocido-a { fill: var(--eq-desconocido-a); }
 .lapchart-linea.eq-desconocido-b, .lapchart-abandono.eq-desconocido-b { stroke: var(--eq-desconocido-b); }
 .lapchart-punto.eq-desconocido-b { fill: var(--eq-desconocido-b); }
+.lapchart-linea.eq-bruce-mclaren-motor-racing-1971-a, .lapchart-abandono.eq-bruce-mclaren-motor-racing-1971-a { stroke: var(--eq-bruce-mclaren-motor-racing-1971-a); }
+.lapchart-punto.eq-bruce-mclaren-motor-racing-1971-a { fill: var(--eq-bruce-mclaren-motor-racing-1971-a); }
+.lapchart-linea.eq-bruce-mclaren-motor-racing-1971-b, .lapchart-abandono.eq-bruce-mclaren-motor-racing-1971-b { stroke: var(--eq-bruce-mclaren-motor-racing-1971-b); }
+.lapchart-punto.eq-bruce-mclaren-motor-racing-1971-b { fill: var(--eq-bruce-mclaren-motor-racing-1971-b); }
+.lapchart-linea.eq-mclaren-1983-a, .lapchart-abandono.eq-mclaren-1983-a { stroke: var(--eq-mclaren-1983-a); }
+.lapchart-punto.eq-mclaren-1983-a { fill: var(--eq-mclaren-1983-a); }
+.lapchart-linea.eq-mclaren-1983-b, .lapchart-abandono.eq-mclaren-1983-b { stroke: var(--eq-mclaren-1983-b); }
+.lapchart-punto.eq-mclaren-1983-b { fill: var(--eq-mclaren-1983-b); }
 .lapchart-linea.eq-williams-1994-a, .lapchart-abandono.eq-williams-1994-a { stroke: var(--eq-williams-1994-a); }
 .lapchart-punto.eq-williams-1994-a { fill: var(--eq-williams-1994-a); }
 .lapchart-linea.eq-williams-1994-b, .lapchart-abandono.eq-williams-1994-b { stroke: var(--eq-williams-1994-b); }
