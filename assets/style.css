@@ -447,6 +447,48 @@ p.subtitulo.sugerencia { font-style: italic; margin-top: -8px; }
 .grafico-linea.eq-desconocido-b { stroke: var(--eq-desconocido-b); }
 .grafico-punto.eq-desconocido-b, .grafico-punto-recortado.eq-desconocido-b { fill: var(--eq-desconocido-b); }
 .chip-comparativa.eq-desconocido-b .chip-swatch { background: var(--eq-desconocido-b); }
+.grafico-linea.eq-williams-1993-a { stroke: var(--eq-williams-1993-a); }
+.grafico-punto.eq-williams-1993-a, .grafico-punto-recortado.eq-williams-1993-a { fill: var(--eq-williams-1993-a); }
+.chip-comparativa.eq-williams-1993-a .chip-swatch { background: var(--eq-williams-1993-a); }
+.grafico-linea.eq-williams-1993-b { stroke: var(--eq-williams-1993-b); }
+.grafico-punto.eq-williams-1993-b, .grafico-punto-recortado.eq-williams-1993-b { fill: var(--eq-williams-1993-b); }
+.chip-comparativa.eq-williams-1993-b .chip-swatch { background: var(--eq-williams-1993-b); }
+.grafico-linea.eq-tyrrell-1993-a { stroke: var(--eq-tyrrell-1993-a); }
+.grafico-punto.eq-tyrrell-1993-a, .grafico-punto-recortado.eq-tyrrell-1993-a { fill: var(--eq-tyrrell-1993-a); }
+.chip-comparativa.eq-tyrrell-1993-a .chip-swatch { background: var(--eq-tyrrell-1993-a); }
+.grafico-linea.eq-tyrrell-1993-b { stroke: var(--eq-tyrrell-1993-b); }
+.grafico-punto.eq-tyrrell-1993-b, .grafico-punto-recortado.eq-tyrrell-1993-b { fill: var(--eq-tyrrell-1993-b); }
+.chip-comparativa.eq-tyrrell-1993-b .chip-swatch { background: var(--eq-tyrrell-1993-b); }
+.grafico-linea.eq-benetton-1993-a { stroke: var(--eq-benetton-1993-a); }
+.grafico-punto.eq-benetton-1993-a, .grafico-punto-recortado.eq-benetton-1993-a { fill: var(--eq-benetton-1993-a); }
+.chip-comparativa.eq-benetton-1993-a .chip-swatch { background: var(--eq-benetton-1993-a); }
+.grafico-linea.eq-benetton-1993-b { stroke: var(--eq-benetton-1993-b); }
+.grafico-punto.eq-benetton-1993-b, .grafico-punto-recortado.eq-benetton-1993-b { fill: var(--eq-benetton-1993-b); }
+.chip-comparativa.eq-benetton-1993-b .chip-swatch { background: var(--eq-benetton-1993-b); }
+.grafico-linea.eq-lotus-1993-a { stroke: var(--eq-lotus-1993-a); }
+.grafico-punto.eq-lotus-1993-a, .grafico-punto-recortado.eq-lotus-1993-a { fill: var(--eq-lotus-1993-a); }
+.chip-comparativa.eq-lotus-1993-a .chip-swatch { background: var(--eq-lotus-1993-a); }
+.grafico-linea.eq-lotus-1993-b { stroke: var(--eq-lotus-1993-b); }
+.grafico-punto.eq-lotus-1993-b, .grafico-punto-recortado.eq-lotus-1993-b { fill: var(--eq-lotus-1993-b); }
+.chip-comparativa.eq-lotus-1993-b .chip-swatch { background: var(--eq-lotus-1993-b); }
+.grafico-linea.eq-larrousse-1993-a { stroke: var(--eq-larrousse-1993-a); }
+.grafico-punto.eq-larrousse-1993-a, .grafico-punto-recortado.eq-larrousse-1993-a { fill: var(--eq-larrousse-1993-a); }
+.chip-comparativa.eq-larrousse-1993-a .chip-swatch { background: var(--eq-larrousse-1993-a); }
+.grafico-linea.eq-larrousse-1993-b { stroke: var(--eq-larrousse-1993-b); }
+.grafico-punto.eq-larrousse-1993-b, .grafico-punto-recortado.eq-larrousse-1993-b { fill: var(--eq-larrousse-1993-b); }
+.chip-comparativa.eq-larrousse-1993-b .chip-swatch { background: var(--eq-larrousse-1993-b); }
+.grafico-linea.eq-ligier-1993-a { stroke: var(--eq-ligier-1993-a); }
+.grafico-punto.eq-ligier-1993-a, .grafico-punto-recortado.eq-ligier-1993-a { fill: var(--eq-ligier-1993-a); }
+.chip-comparativa.eq-ligier-1993-a .chip-swatch { background: var(--eq-ligier-1993-a); }
+.grafico-linea.eq-ligier-1993-b { stroke: var(--eq-ligier-1993-b); }
+.grafico-punto.eq-ligier-1993-b, .grafico-punto-recortado.eq-ligier-1993-b { fill: var(--eq-ligier-1993-b); }
+.chip-comparativa.eq-ligier-1993-b .chip-swatch { background: var(--eq-ligier-1993-b); }
+.grafico-linea.eq-sauber-1993-a { stroke: var(--eq-sauber-1993-a); }
+.grafico-punto.eq-sauber-1993-a, .grafico-punto-recortado.eq-sauber-1993-a { fill: var(--eq-sauber-1993-a); }
+.chip-comparativa.eq-sauber-1993-a .chip-swatch { background: var(--eq-sauber-1993-a); }
+.grafico-linea.eq-sauber-1993-b { stroke: var(--eq-sauber-1993-b); }
+.grafico-punto.eq-sauber-1993-b, .grafico-punto-recortado.eq-sauber-1993-b { fill: var(--eq-sauber-1993-b); }
+.chip-comparativa.eq-sauber-1993-b .chip-swatch { background: var(--eq-sauber-1993-b); }
 .grafico-linea.eq-footwork-1993-a { stroke: var(--eq-footwork-1993-a); }
 .grafico-punto.eq-footwork-1993-a, .grafico-punto-recortado.eq-footwork-1993-a { fill: var(--eq-footwork-1993-a); }
 .chip-comparativa.eq-footwork-1993-a .chip-swatch { background: var(--eq-footwork-1993-a); }
@@ -1091,6 +1133,20 @@ footer.sitio a { color: var(--text-muted); }
   --eq-marussia-b: #AE93A5;
   --eq-desconocido-a: #6B6B6B;
   --eq-desconocido-b: #AEAEAE;
+  --eq-williams-1993-a: #1A4B93;
+  --eq-williams-1993-b: #819CC4;
+  --eq-tyrrell-1993-a: #802D39;
+  --eq-tyrrell-1993-b: #B98C92;
+  --eq-benetton-1993-a: #C9AD00;
+  --eq-benetton-1993-b: #E1D273;
+  --eq-lotus-1993-a: #2E7D32;
+  --eq-lotus-1993-b: #8CB88E;
+  --eq-larrousse-1993-a: #F7A201;
+  --eq-larrousse-1993-b: #FBCC73;
+  --eq-ligier-1993-a: #2B76DB;
+  --eq-ligier-1993-b: #8AB4EB;
+  --eq-sauber-1993-a: #4B4B4B;
+  --eq-sauber-1993-b: #9C9C9C;
   --eq-footwork-1993-a: #8A5FC8;
   --eq-footwork-1993-b: #BFA7E1;
   --eq-jordan-1993-a: #3558DA;
@@ -1409,6 +1465,34 @@ table.tabla-resumen th, table.tabla-resumen td { text-align: left; }
 .lapchart-punto.eq-desconocido-a { fill: var(--eq-desconocido-a); }
 .lapchart-linea.eq-desconocido-b, .lapchart-abandono.eq-desconocido-b { stroke: var(--eq-desconocido-b); }
 .lapchart-punto.eq-desconocido-b { fill: var(--eq-desconocido-b); }
+.lapchart-linea.eq-williams-1993-a, .lapchart-abandono.eq-williams-1993-a { stroke: var(--eq-williams-1993-a); }
+.lapchart-punto.eq-williams-1993-a { fill: var(--eq-williams-1993-a); }
+.lapchart-linea.eq-williams-1993-b, .lapchart-abandono.eq-williams-1993-b { stroke: var(--eq-williams-1993-b); }
+.lapchart-punto.eq-williams-1993-b { fill: var(--eq-williams-1993-b); }
+.lapchart-linea.eq-tyrrell-1993-a, .lapchart-abandono.eq-tyrrell-1993-a { stroke: var(--eq-tyrrell-1993-a); }
+.lapchart-punto.eq-tyrrell-1993-a { fill: var(--eq-tyrrell-1993-a); }
+.lapchart-linea.eq-tyrrell-1993-b, .lapchart-abandono.eq-tyrrell-1993-b { stroke: var(--eq-tyrrell-1993-b); }
+.lapchart-punto.eq-tyrrell-1993-b { fill: var(--eq-tyrrell-1993-b); }
+.lapchart-linea.eq-benetton-1993-a, .lapchart-abandono.eq-benetton-1993-a { stroke: var(--eq-benetton-1993-a); }
+.lapchart-punto.eq-benetton-1993-a { fill: var(--eq-benetton-1993-a); }
+.lapchart-linea.eq-benetton-1993-b, .lapchart-abandono.eq-benetton-1993-b { stroke: var(--eq-benetton-1993-b); }
+.lapchart-punto.eq-benetton-1993-b { fill: var(--eq-benetton-1993-b); }
+.lapchart-linea.eq-lotus-1993-a, .lapchart-abandono.eq-lotus-1993-a { stroke: var(--eq-lotus-1993-a); }
+.lapchart-punto.eq-lotus-1993-a { fill: var(--eq-lotus-1993-a); }
+.lapchart-linea.eq-lotus-1993-b, .lapchart-abandono.eq-lotus-1993-b { stroke: var(--eq-lotus-1993-b); }
+.lapchart-punto.eq-lotus-1993-b { fill: var(--eq-lotus-1993-b); }
+.lapchart-linea.eq-larrousse-1993-a, .lapchart-abandono.eq-larrousse-1993-a { stroke: var(--eq-larrousse-1993-a); }
+.lapchart-punto.eq-larrousse-1993-a { fill: var(--eq-larrousse-1993-a); }
+.lapchart-linea.eq-larrousse-1993-b, .lapchart-abandono.eq-larrousse-1993-b { stroke: var(--eq-larrousse-1993-b); }
+.lapchart-punto.eq-larrousse-1993-b { fill: var(--eq-larrousse-1993-b); }
+.lapchart-linea.eq-ligier-1993-a, .lapchart-abandono.eq-ligier-1993-a { stroke: var(--eq-ligier-1993-a); }
+.lapchart-punto.eq-ligier-1993-a { fill: var(--eq-ligier-1993-a); }
+.lapchart-linea.eq-ligier-1993-b, .lapchart-abandono.eq-ligier-1993-b { stroke: var(--eq-ligier-1993-b); }
+.lapchart-punto.eq-ligier-1993-b { fill: var(--eq-ligier-1993-b); }
+.lapchart-linea.eq-sauber-1993-a, .lapchart-abandono.eq-sauber-1993-a { stroke: var(--eq-sauber-1993-a); }
+.lapchart-punto.eq-sauber-1993-a { fill: var(--eq-sauber-1993-a); }
+.lapchart-linea.eq-sauber-1993-b, .lapchart-abandono.eq-sauber-1993-b { stroke: var(--eq-sauber-1993-b); }
+.lapchart-punto.eq-sauber-1993-b { fill: var(--eq-sauber-1993-b); }
 .lapchart-linea.eq-footwork-1993-a, .lapchart-abandono.eq-footwork-1993-a { stroke: var(--eq-footwork-1993-a); }
 .lapchart-punto.eq-footwork-1993-a { fill: var(--eq-footwork-1993-a); }
 .lapchart-linea.eq-footwork-1993-b, .lapchart-abandono.eq-footwork-1993-b { stroke: var(--eq-footwork-1993-b); }
