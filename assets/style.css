@@ -447,6 +447,30 @@ p.subtitulo.sugerencia { font-style: italic; margin-top: -8px; }
 .grafico-linea.eq-desconocido-b { stroke: var(--eq-desconocido-b); }
 .grafico-punto.eq-desconocido-b, .grafico-punto-recortado.eq-desconocido-b { fill: var(--eq-desconocido-b); }
 .chip-comparativa.eq-desconocido-b .chip-swatch { background: var(--eq-desconocido-b); }
+.grafico-linea.eq-footwork-1993-a { stroke: var(--eq-footwork-1993-a); }
+.grafico-punto.eq-footwork-1993-a, .grafico-punto-recortado.eq-footwork-1993-a { fill: var(--eq-footwork-1993-a); }
+.chip-comparativa.eq-footwork-1993-a .chip-swatch { background: var(--eq-footwork-1993-a); }
+.grafico-linea.eq-footwork-1993-b { stroke: var(--eq-footwork-1993-b); }
+.grafico-punto.eq-footwork-1993-b, .grafico-punto-recortado.eq-footwork-1993-b { fill: var(--eq-footwork-1993-b); }
+.chip-comparativa.eq-footwork-1993-b .chip-swatch { background: var(--eq-footwork-1993-b); }
+.grafico-linea.eq-jordan-1993-a { stroke: var(--eq-jordan-1993-a); }
+.grafico-punto.eq-jordan-1993-a, .grafico-punto-recortado.eq-jordan-1993-a { fill: var(--eq-jordan-1993-a); }
+.chip-comparativa.eq-jordan-1993-a .chip-swatch { background: var(--eq-jordan-1993-a); }
+.grafico-linea.eq-jordan-1993-b { stroke: var(--eq-jordan-1993-b); }
+.grafico-punto.eq-jordan-1993-b, .grafico-punto-recortado.eq-jordan-1993-b { fill: var(--eq-jordan-1993-b); }
+.chip-comparativa.eq-jordan-1993-b .chip-swatch { background: var(--eq-jordan-1993-b); }
+.grafico-linea.eq-lola-1993-a { stroke: var(--eq-lola-1993-a); }
+.grafico-punto.eq-lola-1993-a, .grafico-punto-recortado.eq-lola-1993-a { fill: var(--eq-lola-1993-a); }
+.chip-comparativa.eq-lola-1993-a .chip-swatch { background: var(--eq-lola-1993-a); }
+.grafico-linea.eq-lola-1993-b { stroke: var(--eq-lola-1993-b); }
+.grafico-punto.eq-lola-1993-b, .grafico-punto-recortado.eq-lola-1993-b { fill: var(--eq-lola-1993-b); }
+.chip-comparativa.eq-lola-1993-b .chip-swatch { background: var(--eq-lola-1993-b); }
+.grafico-linea.eq-minardi-1993-a { stroke: var(--eq-minardi-1993-a); }
+.grafico-punto.eq-minardi-1993-a, .grafico-punto-recortado.eq-minardi-1993-a { fill: var(--eq-minardi-1993-a); }
+.chip-comparativa.eq-minardi-1993-a .chip-swatch { background: var(--eq-minardi-1993-a); }
+.grafico-linea.eq-minardi-1993-b { stroke: var(--eq-minardi-1993-b); }
+.grafico-punto.eq-minardi-1993-b, .grafico-punto-recortado.eq-minardi-1993-b { fill: var(--eq-minardi-1993-b); }
+.chip-comparativa.eq-minardi-1993-b .chip-swatch { background: var(--eq-minardi-1993-b); }
 .grafico-linea.eq-bruce-mclaren-motor-racing-1971-a { stroke: var(--eq-bruce-mclaren-motor-racing-1971-a); }
 .grafico-punto.eq-bruce-mclaren-motor-racing-1971-a, .grafico-punto-recortado.eq-bruce-mclaren-motor-racing-1971-a { fill: var(--eq-bruce-mclaren-motor-racing-1971-a); }
 .chip-comparativa.eq-bruce-mclaren-motor-racing-1971-a .chip-swatch { background: var(--eq-bruce-mclaren-motor-racing-1971-a); }
@@ -1067,6 +1091,14 @@ footer.sitio a { color: var(--text-muted); }
   --eq-marussia-b: #AE93A5;
   --eq-desconocido-a: #6B6B6B;
   --eq-desconocido-b: #AEAEAE;
+  --eq-footwork-1993-a: #8A5FC8;
+  --eq-footwork-1993-b: #BFA7E1;
+  --eq-jordan-1993-a: #3558DA;
+  --eq-jordan-1993-b: #90A3EB;
+  --eq-lola-1993-a: #E06C8A;
+  --eq-lola-1993-b: #EEAEBF;
+  --eq-minardi-1993-a: #9BA4AD;
+  --eq-minardi-1993-b: #C8CDD2;
   --eq-bruce-mclaren-motor-racing-1971-a: #ED6500;
   --eq-bruce-mclaren-motor-racing-1971-b: #F5AA73;
   --eq-mclaren-1983-a: #AE1C28;
@@ -1377,6 +1409,22 @@ table.tabla-resumen th, table.tabla-resumen td { text-align: left; }
 .lapchart-punto.eq-desconocido-a { fill: var(--eq-desconocido-a); }
 .lapchart-linea.eq-desconocido-b, .lapchart-abandono.eq-desconocido-b { stroke: var(--eq-desconocido-b); }
 .lapchart-punto.eq-desconocido-b { fill: var(--eq-desconocido-b); }
+.lapchart-linea.eq-footwork-1993-a, .lapchart-abandono.eq-footwork-1993-a { stroke: var(--eq-footwork-1993-a); }
+.lapchart-punto.eq-footwork-1993-a { fill: var(--eq-footwork-1993-a); }
+.lapchart-linea.eq-footwork-1993-b, .lapchart-abandono.eq-footwork-1993-b { stroke: var(--eq-footwork-1993-b); }
+.lapchart-punto.eq-footwork-1993-b { fill: var(--eq-footwork-1993-b); }
+.lapchart-linea.eq-jordan-1993-a, .lapchart-abandono.eq-jordan-1993-a { stroke: var(--eq-jordan-1993-a); }
+.lapchart-punto.eq-jordan-1993-a { fill: var(--eq-jordan-1993-a); }
+.lapchart-linea.eq-jordan-1993-b, .lapchart-abandono.eq-jordan-1993-b { stroke: var(--eq-jordan-1993-b); }
+.lapchart-punto.eq-jordan-1993-b { fill: var(--eq-jordan-1993-b); }
+.lapchart-linea.eq-lola-1993-a, .lapchart-abandono.eq-lola-1993-a { stroke: var(--eq-lola-1993-a); }
+.lapchart-punto.eq-lola-1993-a { fill: var(--eq-lola-1993-a); }
+.lapchart-linea.eq-lola-1993-b, .lapchart-abandono.eq-lola-1993-b { stroke: var(--eq-lola-1993-b); }
+.lapchart-punto.eq-lola-1993-b { fill: var(--eq-lola-1993-b); }
+.lapchart-linea.eq-minardi-1993-a, .lapchart-abandono.eq-minardi-1993-a { stroke: var(--eq-minardi-1993-a); }
+.lapchart-punto.eq-minardi-1993-a { fill: var(--eq-minardi-1993-a); }
+.lapchart-linea.eq-minardi-1993-b, .lapchart-abandono.eq-minardi-1993-b { stroke: var(--eq-minardi-1993-b); }
+.lapchart-punto.eq-minardi-1993-b { fill: var(--eq-minardi-1993-b); }
 .lapchart-linea.eq-bruce-mclaren-motor-racing-1971-a, .lapchart-abandono.eq-bruce-mclaren-motor-racing-1971-a { stroke: var(--eq-bruce-mclaren-motor-racing-1971-a); }
 .lapchart-punto.eq-bruce-mclaren-motor-racing-1971-a { fill: var(--eq-bruce-mclaren-motor-racing-1971-a); }
 .lapchart-linea.eq-bruce-mclaren-motor-racing-1971-b, .lapchart-abandono.eq-bruce-mclaren-motor-racing-1971-b { stroke: var(--eq-bruce-mclaren-motor-racing-1971-b); }
