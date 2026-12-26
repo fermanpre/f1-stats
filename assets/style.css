@@ -447,6 +447,84 @@ p.subtitulo.sugerencia { font-style: italic; margin-top: -8px; }
 .grafico-linea.eq-desconocido-b { stroke: var(--eq-desconocido-b); }
 .grafico-punto.eq-desconocido-b, .grafico-punto-recortado.eq-desconocido-b { fill: var(--eq-desconocido-b); }
 .chip-comparativa.eq-desconocido-b .chip-swatch { background: var(--eq-desconocido-b); }
+.grafico-linea.eq-elf-team-tyrrell-1971-a { stroke: var(--eq-elf-team-tyrrell-1971-a); }
+.grafico-punto.eq-elf-team-tyrrell-1971-a, .grafico-punto-recortado.eq-elf-team-tyrrell-1971-a { fill: var(--eq-elf-team-tyrrell-1971-a); }
+.chip-comparativa.eq-elf-team-tyrrell-1971-a .chip-swatch { background: var(--eq-elf-team-tyrrell-1971-a); }
+.grafico-linea.eq-elf-team-tyrrell-1971-b { stroke: var(--eq-elf-team-tyrrell-1971-b); }
+.grafico-punto.eq-elf-team-tyrrell-1971-b, .grafico-punto-recortado.eq-elf-team-tyrrell-1971-b { fill: var(--eq-elf-team-tyrrell-1971-b); }
+.chip-comparativa.eq-elf-team-tyrrell-1971-b .chip-swatch { background: var(--eq-elf-team-tyrrell-1971-b); }
+.grafico-linea.eq-world-wide-racing-1971-a { stroke: var(--eq-world-wide-racing-1971-a); }
+.grafico-punto.eq-world-wide-racing-1971-a, .grafico-punto-recortado.eq-world-wide-racing-1971-a { fill: var(--eq-world-wide-racing-1971-a); }
+.chip-comparativa.eq-world-wide-racing-1971-a .chip-swatch { background: var(--eq-world-wide-racing-1971-a); }
+.grafico-linea.eq-world-wide-racing-1971-b { stroke: var(--eq-world-wide-racing-1971-b); }
+.grafico-punto.eq-world-wide-racing-1971-b, .grafico-punto-recortado.eq-world-wide-racing-1971-b { fill: var(--eq-world-wide-racing-1971-b); }
+.chip-comparativa.eq-world-wide-racing-1971-b .chip-swatch { background: var(--eq-world-wide-racing-1971-b); }
+.grafico-linea.eq-rob-walker-racing-team-1971-a { stroke: var(--eq-rob-walker-racing-team-1971-a); }
+.grafico-punto.eq-rob-walker-racing-team-1971-a, .grafico-punto-recortado.eq-rob-walker-racing-team-1971-a { fill: var(--eq-rob-walker-racing-team-1971-a); }
+.chip-comparativa.eq-rob-walker-racing-team-1971-a .chip-swatch { background: var(--eq-rob-walker-racing-team-1971-a); }
+.grafico-linea.eq-rob-walker-racing-team-1971-b { stroke: var(--eq-rob-walker-racing-team-1971-b); }
+.grafico-punto.eq-rob-walker-racing-team-1971-b, .grafico-punto-recortado.eq-rob-walker-racing-team-1971-b { fill: var(--eq-rob-walker-racing-team-1971-b); }
+.chip-comparativa.eq-rob-walker-racing-team-1971-b .chip-swatch { background: var(--eq-rob-walker-racing-team-1971-b); }
+.grafico-linea.eq-team-surtees-1971-a { stroke: var(--eq-team-surtees-1971-a); }
+.grafico-punto.eq-team-surtees-1971-a, .grafico-punto-recortado.eq-team-surtees-1971-a { fill: var(--eq-team-surtees-1971-a); }
+.chip-comparativa.eq-team-surtees-1971-a .chip-swatch { background: var(--eq-team-surtees-1971-a); }
+.grafico-linea.eq-team-surtees-1971-b { stroke: var(--eq-team-surtees-1971-b); }
+.grafico-punto.eq-team-surtees-1971-b, .grafico-punto-recortado.eq-team-surtees-1971-b { fill: var(--eq-team-surtees-1971-b); }
+.chip-comparativa.eq-team-surtees-1971-b .chip-swatch { background: var(--eq-team-surtees-1971-b); }
+.grafico-linea.eq-motor-racing-developments-1971-a { stroke: var(--eq-motor-racing-developments-1971-a); }
+.grafico-punto.eq-motor-racing-developments-1971-a, .grafico-punto-recortado.eq-motor-racing-developments-1971-a { fill: var(--eq-motor-racing-developments-1971-a); }
+.chip-comparativa.eq-motor-racing-developments-1971-a .chip-swatch { background: var(--eq-motor-racing-developments-1971-a); }
+.grafico-linea.eq-motor-racing-developments-1971-b { stroke: var(--eq-motor-racing-developments-1971-b); }
+.grafico-punto.eq-motor-racing-developments-1971-b, .grafico-punto-recortado.eq-motor-racing-developments-1971-b { fill: var(--eq-motor-racing-developments-1971-b); }
+.chip-comparativa.eq-motor-racing-developments-1971-b .chip-swatch { background: var(--eq-motor-racing-developments-1971-b); }
+.grafico-linea.eq-equipe-matra-1971-a { stroke: var(--eq-equipe-matra-1971-a); }
+.grafico-punto.eq-equipe-matra-1971-a, .grafico-punto-recortado.eq-equipe-matra-1971-a { fill: var(--eq-equipe-matra-1971-a); }
+.chip-comparativa.eq-equipe-matra-1971-a .chip-swatch { background: var(--eq-equipe-matra-1971-a); }
+.grafico-linea.eq-equipe-matra-1971-b { stroke: var(--eq-equipe-matra-1971-b); }
+.grafico-punto.eq-equipe-matra-1971-b, .grafico-punto-recortado.eq-equipe-matra-1971-b { fill: var(--eq-equipe-matra-1971-b); }
+.chip-comparativa.eq-equipe-matra-1971-b .chip-swatch { background: var(--eq-equipe-matra-1971-b); }
+.grafico-linea.eq-frank-williams-racing-cars-1971-a { stroke: var(--eq-frank-williams-racing-cars-1971-a); }
+.grafico-punto.eq-frank-williams-racing-cars-1971-a, .grafico-punto-recortado.eq-frank-williams-racing-cars-1971-a { fill: var(--eq-frank-williams-racing-cars-1971-a); }
+.chip-comparativa.eq-frank-williams-racing-cars-1971-a .chip-swatch { background: var(--eq-frank-williams-racing-cars-1971-a); }
+.grafico-linea.eq-frank-williams-racing-cars-1971-b { stroke: var(--eq-frank-williams-racing-cars-1971-b); }
+.grafico-punto.eq-frank-williams-racing-cars-1971-b, .grafico-punto-recortado.eq-frank-williams-racing-cars-1971-b { fill: var(--eq-frank-williams-racing-cars-1971-b); }
+.chip-comparativa.eq-frank-williams-racing-cars-1971-b .chip-swatch { background: var(--eq-frank-williams-racing-cars-1971-b); }
+.grafico-linea.eq-yardley-team-brm-1971-a { stroke: var(--eq-yardley-team-brm-1971-a); }
+.grafico-punto.eq-yardley-team-brm-1971-a, .grafico-punto-recortado.eq-yardley-team-brm-1971-a { fill: var(--eq-yardley-team-brm-1971-a); }
+.chip-comparativa.eq-yardley-team-brm-1971-a .chip-swatch { background: var(--eq-yardley-team-brm-1971-a); }
+.grafico-linea.eq-yardley-team-brm-1971-b { stroke: var(--eq-yardley-team-brm-1971-b); }
+.grafico-punto.eq-yardley-team-brm-1971-b, .grafico-punto-recortado.eq-yardley-team-brm-1971-b { fill: var(--eq-yardley-team-brm-1971-b); }
+.chip-comparativa.eq-yardley-team-brm-1971-b .chip-swatch { background: var(--eq-yardley-team-brm-1971-b); }
+.grafico-linea.eq-stp-march-racing-team-1971-a { stroke: var(--eq-stp-march-racing-team-1971-a); }
+.grafico-punto.eq-stp-march-racing-team-1971-a, .grafico-punto-recortado.eq-stp-march-racing-team-1971-a { fill: var(--eq-stp-march-racing-team-1971-a); }
+.chip-comparativa.eq-stp-march-racing-team-1971-a .chip-swatch { background: var(--eq-stp-march-racing-team-1971-a); }
+.grafico-linea.eq-stp-march-racing-team-1971-b { stroke: var(--eq-stp-march-racing-team-1971-b); }
+.grafico-punto.eq-stp-march-racing-team-1971-b, .grafico-punto-recortado.eq-stp-march-racing-team-1971-b { fill: var(--eq-stp-march-racing-team-1971-b); }
+.chip-comparativa.eq-stp-march-racing-team-1971-b .chip-swatch { background: var(--eq-stp-march-racing-team-1971-b); }
+.grafico-linea.eq-clarke-mordaunt-guthrie-racing-1971-a { stroke: var(--eq-clarke-mordaunt-guthrie-racing-1971-a); }
+.grafico-punto.eq-clarke-mordaunt-guthrie-racing-1971-a, .grafico-punto-recortado.eq-clarke-mordaunt-guthrie-racing-1971-a { fill: var(--eq-clarke-mordaunt-guthrie-racing-1971-a); }
+.chip-comparativa.eq-clarke-mordaunt-guthrie-racing-1971-a .chip-swatch { background: var(--eq-clarke-mordaunt-guthrie-racing-1971-a); }
+.grafico-linea.eq-clarke-mordaunt-guthrie-racing-1971-b { stroke: var(--eq-clarke-mordaunt-guthrie-racing-1971-b); }
+.grafico-punto.eq-clarke-mordaunt-guthrie-racing-1971-b, .grafico-punto-recortado.eq-clarke-mordaunt-guthrie-racing-1971-b { fill: var(--eq-clarke-mordaunt-guthrie-racing-1971-b); }
+.chip-comparativa.eq-clarke-mordaunt-guthrie-racing-1971-b .chip-swatch { background: var(--eq-clarke-mordaunt-guthrie-racing-1971-b); }
+.grafico-linea.eq-shell-arnold-1971-a { stroke: var(--eq-shell-arnold-1971-a); }
+.grafico-punto.eq-shell-arnold-1971-a, .grafico-punto-recortado.eq-shell-arnold-1971-a { fill: var(--eq-shell-arnold-1971-a); }
+.chip-comparativa.eq-shell-arnold-1971-a .chip-swatch { background: var(--eq-shell-arnold-1971-a); }
+.grafico-linea.eq-shell-arnold-1971-b { stroke: var(--eq-shell-arnold-1971-b); }
+.grafico-punto.eq-shell-arnold-1971-b, .grafico-punto-recortado.eq-shell-arnold-1971-b { fill: var(--eq-shell-arnold-1971-b); }
+.chip-comparativa.eq-shell-arnold-1971-b .chip-swatch { background: var(--eq-shell-arnold-1971-b); }
+.grafico-linea.eq-jolly-club-1971-a { stroke: var(--eq-jolly-club-1971-a); }
+.grafico-punto.eq-jolly-club-1971-a, .grafico-punto-recortado.eq-jolly-club-1971-a { fill: var(--eq-jolly-club-1971-a); }
+.chip-comparativa.eq-jolly-club-1971-a .chip-swatch { background: var(--eq-jolly-club-1971-a); }
+.grafico-linea.eq-jolly-club-1971-b { stroke: var(--eq-jolly-club-1971-b); }
+.grafico-punto.eq-jolly-club-1971-b, .grafico-punto-recortado.eq-jolly-club-1971-b { fill: var(--eq-jolly-club-1971-b); }
+.chip-comparativa.eq-jolly-club-1971-b .chip-swatch { background: var(--eq-jolly-club-1971-b); }
+.grafico-linea.eq-ecurie-bonnier-1971-a { stroke: var(--eq-ecurie-bonnier-1971-a); }
+.grafico-punto.eq-ecurie-bonnier-1971-a, .grafico-punto-recortado.eq-ecurie-bonnier-1971-a { fill: var(--eq-ecurie-bonnier-1971-a); }
+.chip-comparativa.eq-ecurie-bonnier-1971-a .chip-swatch { background: var(--eq-ecurie-bonnier-1971-a); }
+.grafico-linea.eq-ecurie-bonnier-1971-b { stroke: var(--eq-ecurie-bonnier-1971-b); }
+.grafico-punto.eq-ecurie-bonnier-1971-b, .grafico-punto-recortado.eq-ecurie-bonnier-1971-b { fill: var(--eq-ecurie-bonnier-1971-b); }
+.chip-comparativa.eq-ecurie-bonnier-1971-b .chip-swatch { background: var(--eq-ecurie-bonnier-1971-b); }
 .grafico-linea.eq-alfa-romeo-1983-a { stroke: var(--eq-alfa-romeo-1983-a); }
 .grafico-punto.eq-alfa-romeo-1983-a, .grafico-punto-recortado.eq-alfa-romeo-1983-a { fill: var(--eq-alfa-romeo-1983-a); }
 .chip-comparativa.eq-alfa-romeo-1983-a .chip-swatch { background: var(--eq-alfa-romeo-1983-a); }
@@ -1209,6 +1287,32 @@ footer.sitio a { color: var(--text-muted); }
   --eq-marussia-b: #AE93A5;
   --eq-desconocido-a: #6B6B6B;
   --eq-desconocido-b: #AEAEAE;
+  --eq-elf-team-tyrrell-1971-a: #005BC1;
+  --eq-elf-team-tyrrell-1971-b: #73A5DD;
+  --eq-world-wide-racing-1971-a: #C79F3E;
+  --eq-world-wide-racing-1971-b: #E0CA95;
+  --eq-rob-walker-racing-team-1971-a: #45486F;
+  --eq-rob-walker-racing-team-1971-b: #999AB0;
+  --eq-team-surtees-1971-a: #ABB7BF;
+  --eq-team-surtees-1971-b: #D1D7DC;
+  --eq-motor-racing-developments-1971-a: #7BC47F;
+  --eq-motor-racing-developments-1971-b: #B6DFB9;
+  --eq-equipe-matra-1971-a: #2F7FE0;
+  --eq-equipe-matra-1971-b: #8DB9EE;
+  --eq-frank-williams-racing-cars-1971-a: #36419E;
+  --eq-frank-williams-racing-cars-1971-b: #9096CA;
+  --eq-yardley-team-brm-1971-a: #A89C7E;
+  --eq-yardley-team-brm-1971-b: #CFC9B8;
+  --eq-stp-march-racing-team-1971-a: #FF4C2E;
+  --eq-stp-march-racing-team-1971-b: #FF9D8C;
+  --eq-clarke-mordaunt-guthrie-racing-1971-a: #A3C200;
+  --eq-clarke-mordaunt-guthrie-racing-1971-b: #CCDD73;
+  --eq-shell-arnold-1971-a: #FF9A18;
+  --eq-shell-arnold-1971-b: #FFC780;
+  --eq-jolly-club-1971-a: #6B6C72;
+  --eq-jolly-club-1971-b: #AEAEB1;
+  --eq-ecurie-bonnier-1971-a: #9C6B1E;
+  --eq-ecurie-bonnier-1971-b: #C9AE83;
   --eq-alfa-romeo-1983-a: #BE004A;
   --eq-alfa-romeo-1983-b: #DB739B;
   --eq-arrows-1983-a: #DA772B;
@@ -1573,6 +1677,58 @@ table.tabla-resumen th, table.tabla-resumen td { text-align: left; }
 .lapchart-punto.eq-desconocido-a { fill: var(--eq-desconocido-a); }
 .lapchart-linea.eq-desconocido-b, .lapchart-abandono.eq-desconocido-b { stroke: var(--eq-desconocido-b); }
 .lapchart-punto.eq-desconocido-b { fill: var(--eq-desconocido-b); }
+.lapchart-linea.eq-elf-team-tyrrell-1971-a, .lapchart-abandono.eq-elf-team-tyrrell-1971-a { stroke: var(--eq-elf-team-tyrrell-1971-a); }
+.lapchart-punto.eq-elf-team-tyrrell-1971-a { fill: var(--eq-elf-team-tyrrell-1971-a); }
+.lapchart-linea.eq-elf-team-tyrrell-1971-b, .lapchart-abandono.eq-elf-team-tyrrell-1971-b { stroke: var(--eq-elf-team-tyrrell-1971-b); }
+.lapchart-punto.eq-elf-team-tyrrell-1971-b { fill: var(--eq-elf-team-tyrrell-1971-b); }
+.lapchart-linea.eq-world-wide-racing-1971-a, .lapchart-abandono.eq-world-wide-racing-1971-a { stroke: var(--eq-world-wide-racing-1971-a); }
+.lapchart-punto.eq-world-wide-racing-1971-a { fill: var(--eq-world-wide-racing-1971-a); }
+.lapchart-linea.eq-world-wide-racing-1971-b, .lapchart-abandono.eq-world-wide-racing-1971-b { stroke: var(--eq-world-wide-racing-1971-b); }
+.lapchart-punto.eq-world-wide-racing-1971-b { fill: var(--eq-world-wide-racing-1971-b); }
+.lapchart-linea.eq-rob-walker-racing-team-1971-a, .lapchart-abandono.eq-rob-walker-racing-team-1971-a { stroke: var(--eq-rob-walker-racing-team-1971-a); }
+.lapchart-punto.eq-rob-walker-racing-team-1971-a { fill: var(--eq-rob-walker-racing-team-1971-a); }
+.lapchart-linea.eq-rob-walker-racing-team-1971-b, .lapchart-abandono.eq-rob-walker-racing-team-1971-b { stroke: var(--eq-rob-walker-racing-team-1971-b); }
+.lapchart-punto.eq-rob-walker-racing-team-1971-b { fill: var(--eq-rob-walker-racing-team-1971-b); }
+.lapchart-linea.eq-team-surtees-1971-a, .lapchart-abandono.eq-team-surtees-1971-a { stroke: var(--eq-team-surtees-1971-a); }
+.lapchart-punto.eq-team-surtees-1971-a { fill: var(--eq-team-surtees-1971-a); }
+.lapchart-linea.eq-team-surtees-1971-b, .lapchart-abandono.eq-team-surtees-1971-b { stroke: var(--eq-team-surtees-1971-b); }
+.lapchart-punto.eq-team-surtees-1971-b { fill: var(--eq-team-surtees-1971-b); }
+.lapchart-linea.eq-motor-racing-developments-1971-a, .lapchart-abandono.eq-motor-racing-developments-1971-a { stroke: var(--eq-motor-racing-developments-1971-a); }
+.lapchart-punto.eq-motor-racing-developments-1971-a { fill: var(--eq-motor-racing-developments-1971-a); }
+.lapchart-linea.eq-motor-racing-developments-1971-b, .lapchart-abandono.eq-motor-racing-developments-1971-b { stroke: var(--eq-motor-racing-developments-1971-b); }
+.lapchart-punto.eq-motor-racing-developments-1971-b { fill: var(--eq-motor-racing-developments-1971-b); }
+.lapchart-linea.eq-equipe-matra-1971-a, .lapchart-abandono.eq-equipe-matra-1971-a { stroke: var(--eq-equipe-matra-1971-a); }
+.lapchart-punto.eq-equipe-matra-1971-a { fill: var(--eq-equipe-matra-1971-a); }
+.lapchart-linea.eq-equipe-matra-1971-b, .lapchart-abandono.eq-equipe-matra-1971-b { stroke: var(--eq-equipe-matra-1971-b); }
+.lapchart-punto.eq-equipe-matra-1971-b { fill: var(--eq-equipe-matra-1971-b); }
+.lapchart-linea.eq-frank-williams-racing-cars-1971-a, .lapchart-abandono.eq-frank-williams-racing-cars-1971-a { stroke: var(--eq-frank-williams-racing-cars-1971-a); }
+.lapchart-punto.eq-frank-williams-racing-cars-1971-a { fill: var(--eq-frank-williams-racing-cars-1971-a); }
+.lapchart-linea.eq-frank-williams-racing-cars-1971-b, .lapchart-abandono.eq-frank-williams-racing-cars-1971-b { stroke: var(--eq-frank-williams-racing-cars-1971-b); }
+.lapchart-punto.eq-frank-williams-racing-cars-1971-b { fill: var(--eq-frank-williams-racing-cars-1971-b); }
+.lapchart-linea.eq-yardley-team-brm-1971-a, .lapchart-abandono.eq-yardley-team-brm-1971-a { stroke: var(--eq-yardley-team-brm-1971-a); }
+.lapchart-punto.eq-yardley-team-brm-1971-a { fill: var(--eq-yardley-team-brm-1971-a); }
+.lapchart-linea.eq-yardley-team-brm-1971-b, .lapchart-abandono.eq-yardley-team-brm-1971-b { stroke: var(--eq-yardley-team-brm-1971-b); }
+.lapchart-punto.eq-yardley-team-brm-1971-b { fill: var(--eq-yardley-team-brm-1971-b); }
+.lapchart-linea.eq-stp-march-racing-team-1971-a, .lapchart-abandono.eq-stp-march-racing-team-1971-a { stroke: var(--eq-stp-march-racing-team-1971-a); }
+.lapchart-punto.eq-stp-march-racing-team-1971-a { fill: var(--eq-stp-march-racing-team-1971-a); }
+.lapchart-linea.eq-stp-march-racing-team-1971-b, .lapchart-abandono.eq-stp-march-racing-team-1971-b { stroke: var(--eq-stp-march-racing-team-1971-b); }
+.lapchart-punto.eq-stp-march-racing-team-1971-b { fill: var(--eq-stp-march-racing-team-1971-b); }
+.lapchart-linea.eq-clarke-mordaunt-guthrie-racing-1971-a, .lapchart-abandono.eq-clarke-mordaunt-guthrie-racing-1971-a { stroke: var(--eq-clarke-mordaunt-guthrie-racing-1971-a); }
+.lapchart-punto.eq-clarke-mordaunt-guthrie-racing-1971-a { fill: var(--eq-clarke-mordaunt-guthrie-racing-1971-a); }
+.lapchart-linea.eq-clarke-mordaunt-guthrie-racing-1971-b, .lapchart-abandono.eq-clarke-mordaunt-guthrie-racing-1971-b { stroke: var(--eq-clarke-mordaunt-guthrie-racing-1971-b); }
+.lapchart-punto.eq-clarke-mordaunt-guthrie-racing-1971-b { fill: var(--eq-clarke-mordaunt-guthrie-racing-1971-b); }
+.lapchart-linea.eq-shell-arnold-1971-a, .lapchart-abandono.eq-shell-arnold-1971-a { stroke: var(--eq-shell-arnold-1971-a); }
+.lapchart-punto.eq-shell-arnold-1971-a { fill: var(--eq-shell-arnold-1971-a); }
+.lapchart-linea.eq-shell-arnold-1971-b, .lapchart-abandono.eq-shell-arnold-1971-b { stroke: var(--eq-shell-arnold-1971-b); }
+.lapchart-punto.eq-shell-arnold-1971-b { fill: var(--eq-shell-arnold-1971-b); }
+.lapchart-linea.eq-jolly-club-1971-a, .lapchart-abandono.eq-jolly-club-1971-a { stroke: var(--eq-jolly-club-1971-a); }
+.lapchart-punto.eq-jolly-club-1971-a { fill: var(--eq-jolly-club-1971-a); }
+.lapchart-linea.eq-jolly-club-1971-b, .lapchart-abandono.eq-jolly-club-1971-b { stroke: var(--eq-jolly-club-1971-b); }
+.lapchart-punto.eq-jolly-club-1971-b { fill: var(--eq-jolly-club-1971-b); }
+.lapchart-linea.eq-ecurie-bonnier-1971-a, .lapchart-abandono.eq-ecurie-bonnier-1971-a { stroke: var(--eq-ecurie-bonnier-1971-a); }
+.lapchart-punto.eq-ecurie-bonnier-1971-a { fill: var(--eq-ecurie-bonnier-1971-a); }
+.lapchart-linea.eq-ecurie-bonnier-1971-b, .lapchart-abandono.eq-ecurie-bonnier-1971-b { stroke: var(--eq-ecurie-bonnier-1971-b); }
+.lapchart-punto.eq-ecurie-bonnier-1971-b { fill: var(--eq-ecurie-bonnier-1971-b); }
 .lapchart-linea.eq-alfa-romeo-1983-a, .lapchart-abandono.eq-alfa-romeo-1983-a { stroke: var(--eq-alfa-romeo-1983-a); }
 .lapchart-punto.eq-alfa-romeo-1983-a { fill: var(--eq-alfa-romeo-1983-a); }
 .lapchart-linea.eq-alfa-romeo-1983-b, .lapchart-abandono.eq-alfa-romeo-1983-b { stroke: var(--eq-alfa-romeo-1983-b); }
